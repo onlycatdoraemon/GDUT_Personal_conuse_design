@@ -1,0 +1,61 @@
+# Reading D:/libero/Modelsim/tcl/vsim/pref.tcl
+# do run.do
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap postlayout ../designer/impl1/simulation/postlayout 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap proasic3 D:/libero/Designer/lib/modelsim/precompiled/vlog/proasic3 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 14:44:01 on Dec 27,2023
+# vlog -reportprogress 300 -vlog01compat -work postlayout D:/experiment/HC86/designer/impl1/HC86_ba.v 
+# -- Compiling module HC86
+# 
+# Top level modules:
+# 	HC86
+# End time: 14:44:01 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 14:44:01 on Dec 27,2023
+# vlog -reportprogress 300 "+incdir+D:/experiment/HC86/stimulus" -vlog01compat -work postlayout D:/experiment/HC86/stimulus/HC86test.v 
+# -- Compiling module HC86test
+# ** Warning: D:/experiment/HC86/stimulus/HC86test.v(9): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# ** Warning: D:/experiment/HC86/stimulus/HC86test.v(9): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# Top level modules:
+# 	HC86test
+# End time: 14:44:01 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# vsim -L proasic3 -L postlayout -t 1ps -sdfmax /newone=D:/experiment/HC86/designer/impl1/HC86_ba.sdf postlayout.HC86test 
+# Start time: 14:44:02 on Dec 27,2023
+# //  ModelSim Microsemi 10.5c Jul 21 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading postlayout.HC86test
+# Loading postlayout.HC86
+# Loading proasic3.IOIN_IB
+# Loading proasic3.XOR2
+# Loading proasic3.IOPAD_IN
+# Loading proasic3.IOPAD_TRI
+# Loading proasic3.IOTRI_OB_EB
+# Loading proasic3.GND
+# Loading proasic3.VCC
+# SDF 10.5c Compiler 2016.07 Jul 21 2016
+# 
+# Loading instances from D:/experiment/HC86/designer/impl1/HC86_ba.sdf
+# Loading proasic3.UDP_MUX2
+# Loading timing data from D:/experiment/HC86/designer/impl1/HC86_ba.sdf
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /HC86test File: D:/experiment/HC86/stimulus/HC86test.v
+# End time: 14:44:16 on Dec 27,2023, Elapsed time: 0:00:14
+# Errors: 0, Warnings: 0

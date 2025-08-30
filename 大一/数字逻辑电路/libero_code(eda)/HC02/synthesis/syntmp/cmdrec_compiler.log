@@ -1,0 +1,9 @@
+D:\libero\SynplifyPro\bin64\c_hdl.exe  -osyn  D:\experiment\HC02\synthesis\synwork\HC02_comp.srs  -top  HC02  -hdllog  D:\experiment\HC02\synthesis\synlog\HC02_compiler.srr  -encrypt  -mp  4  -verification_mode 0  -verilog  -prodtype  synplify_pro  -nram -fixsmult -divnmod   -I D:\experiment\HC02\synthesis\  -I D:\libero\SynplifyPro\lib   -v2001  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -encrypt  -pro  -dmgen  D:\experiment\HC02\synthesis\dm  -ui -fid2 -ram -sharing on -ll 2000 -autosm  -lib work D:\experiment\HC02\hdl\HC02.v 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\c_hdl.exe -osyn ..\synwork\HC02_comp.srs -top HC02 -hdllog ..\synlog\HC02_compiler.srr -encrypt -mp 4 -verification_mode 0 -verilog -prodtype synplify_pro -nram -fixsmult -divnmod -I ..\ -I ..\..\..\..\libero\SynplifyPro\lib -v2001 -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -encrypt -pro -dmgen ..\dm -ui -fid2 -ram -sharing on -ll 2000 -autosm -lib work ..\..\hdl\HC02.v
+rc:0 success:1 runtime:2
+file:..\synwork\HC02_comp.srs|io:o|time:1703654689|size:1602|exec:0|csum:
+file:..\synlog\HC02_compiler.srr|io:o|time:1703654689|size:2599|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\..\hdl\HC02.v|io:i|time:1703654168|size:232|exec:0|csum:F00A7FEF4D509493F4DB0BCA8DF76995
+file:..\..\..\..\libero\SynplifyPro\bin\c_hdl.exe|io:i|time:1508986516|size:1338368|exec:1|csum:4BE9471CC8F1F34D3F79DD6F3C07C7F5
+file:..\..\..\..\libero\SynplifyPro\bin64\c_hdl.exe|io:i|time:1508986724|size:1754112|exec:1|csum:0724D6BF71D325162DC071CC1383571C

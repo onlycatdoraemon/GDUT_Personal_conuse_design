@@ -1,0 +1,2 @@
+@W: MT530 :"d:\experiment\hc74pro\hdl\hc74.v":6:0:6:5|Found inferred clock _74HC74|Clk1 which controls 2 sequential elements including Q1. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"d:\experiment\hc74pro\hdl\hc74.v":25:0:25:5|Found inferred clock _74HC74|Clk2 which controls 2 sequential elements including Q2. This clock has no specified timing constraint which may adversely impact design performance. 

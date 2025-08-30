@@ -1,0 +1,26 @@
+*****************************************************************
+Pin Report - Date: Wed Dec 27 17:31:45 2023 Pinchecksum: NOT-AVAILABLE
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: HC85
+Family: ProASIC3
+Die: A3P060
+Package: 100 VQFP
+*****************************************************************
+Port |Pin |Fixed |Function      |I/O Std |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+-----|----|------|--------------|--------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+A[0]  97   No     GAA1/IO03RSB0  LVTTL    ---                ---   None           ---   ---               No           No
+A[1]  95   No     GAB1/IO05RSB0  LVTTL    ---                ---   None           ---   ---               No           No
+A[2]  10   No     GFB1/IO87RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+A[3]  16   No     GFA2/IO83RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+B[0]  99   No     IO01RSB0       LVTTL    ---                ---   None           ---   ---               No           No
+B[1]  100  No     IO00RSB0       LVTTL    ---                ---   None           ---   ---               No           No
+B[2]  15   No     GFA1/IO84RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+B[3]  31   No     IO66RSB1       LVTTL    ---                ---   None           ---   ---               No           No
+I[0]  26   No     GEA2/IO71RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+I[1]  19   No     GEC1/IO77RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+I[2]  29   No     IO68RSB1       LVTTL    ---                ---   None           ---   ---               No           No
+Q[0]  30   No     IO67RSB1       LVTTL    12                 High  None           No    35                No           No
+Q[1]  27   No     GEB2/IO70RSB1  LVTTL    12                 High  None           No    35                No           No
+Q[2]  28   No     GEC2/IO69RSB1  LVTTL    12                 High  None           No    35                No           No

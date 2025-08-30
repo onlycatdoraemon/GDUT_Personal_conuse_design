@@ -1,0 +1,3 @@
+@W: CG134 :"D:\experiment\status\hdl\status.v":17:15:17:25|No assignment to bit 0 of D_out_mealy
+@W: CL169 :"D:\experiment\status\hdl\status.v":74:0:74:5|Pruning unused register D_out_mealy[1]. Make sure that there are no unused intermediate registers.
+

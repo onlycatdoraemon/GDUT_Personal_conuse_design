@@ -1,0 +1,16 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -prodtype  synplify_pro   -encrypt  -pro  -rundir  D:\experiment\HC283\synthesis   -part A3P060  -package VQFP100  -grade -1    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile D:\experiment\HC283\synthesis\synlog\report\HC283_fpga_mapper.xml  -top_level_module  HC283  -licensetype  synplifypro_actel  -flow mapping  -mp  4  -prjfile  D:\experiment\HC283\synthesis\scratchproject.prs  -implementation  synthesis  -multisrs  -oedif  D:\experiment\HC283\synthesis\HC283.edn   -freq 100.000   D:\experiment\HC283\synthesis\synwork\HC283_prem.srd  -sap  D:\experiment\HC283\synthesis\HC283.sap  -otap  D:\experiment\HC283\synthesis\HC283.tap  -omap  D:\experiment\HC283\synthesis\HC283.map  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -sap  D:\experiment\HC283\synthesis\HC283.sap  -ologparam  D:\experiment\HC283\synthesis\syntmp\HC283.plg  -osyn  D:\experiment\HC283\synthesis\HC283.srm  -prjdir  D:\experiment\HC283\synthesis\  -prjname  HC283_syn  -log  D:\experiment\HC283\synthesis\synlog\HC283_fpga_mapper.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade -1 -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\HC283_fpga_mapper.xml -top_level_module HC283 -licensetype synplifypro_actel -flow mapping -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -multisrs -oedif ..\HC283.edn -freq 100.000 ..\synwork\HC283_prem.srd -sap ..\HC283.sap -otap ..\HC283.tap -omap ..\HC283.map -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -sap ..\HC283.sap -ologparam HC283.plg -osyn ..\HC283.srm -prjdir ..\ -prjname HC283_syn -log ..\synlog\HC283_fpga_mapper.srr
+rc:0 success:1 runtime:3
+file:..\scratchproject.prs|io:o|time:1703676169|size:1669|exec:0|csum:
+file:..\HC283.edn|io:o|time:1703676176|size:11995|exec:0|csum:
+file:..\synwork\HC283_prem.srd|io:i|time:1703676173|size:1372|exec:0|csum:85498086DBB44F4E82F10A09B12805DE
+file:..\HC283.sap|io:o|time:1703676173|size:113|exec:0|csum:
+file:..\HC283.tap|io:o|time:0|size:0|exec:0|csum:
+file:..\HC283.map|io:o|time:1703676176|size:28|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\HC283.sap|io:o|time:1703676173|size:113|exec:0|csum:
+file:HC283.plg|io:o|time:1703676176|size:97|exec:0|csum:
+file:..\HC283.srm|io:o|time:1703676176|size:65040|exec:0|csum:
+file:..\synlog\HC283_fpga_mapper.srr|io:o|time:1703676176|size:7465|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

@@ -1,0 +1,8 @@
+PROGRAM DE03;
+VAR A,B,C,I;
+BEGIN
+  B := 0;
+  FOR A := 1 TO 99 DO
+	  B := B+A;
+  WRITE(B);
+END.

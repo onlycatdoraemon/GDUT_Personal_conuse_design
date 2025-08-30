@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  HC00  -multisrs  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synwork\HC00_comp.srs  -osyn  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synwork\HC00_mult.srs  -log  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synlog\HC00_multi_srs_gen.srr 
+relcom:D:\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top HC00 -multisrs ..\synwork\HC00_comp.srs -osyn ..\synwork\HC00_mult.srs -log ..\synlog\HC00_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:..\synwork\HC00_comp.srs|io:i|time:1703644865|size:1610|exec:0|csum:6C2D1AC9B1ABE75FF40CB13C41C52AC9
+file:..\synwork\HC00_mult.srs|io:o|time:1703644867|size:1390|exec:0|csum:
+file:..\synlog\HC00_multi_srs_gen.srr|io:o|time:1703644867|size:515|exec:0|csum:
+file:D:\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:D:\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

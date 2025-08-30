@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<form method="GET" action="{{ url_for('index') }}">
+    <div class="input-group mb-3">
+        <input type="text" class="form-control" placeholder="输入关键词搜索图片" name="query" required value="{{ query|default('') }}">
+        <div class="input-group-append">
+            <button class="btn btn-primary" type="submit">搜索</button>
+        </div>
+    </div>
+</form>
+
+{% if query %}
+<div class="grid">
+    <div class="grid-sizer"></div>
+    {% for image in images %}
+    <div class="grid-item">
+        <a href="{{ image.largeImageURL }}" target="_blank">
+            <img src="{{ image.previewURL }}" alt="{{ image.tags }}" class="img-fluid">
+        </a>
+    </div>
+    {% endfor %}
+</div>
+<div class="page-load-status">
+    <p class="infinite-scroll-request">加载中...</p>
+    <p class="infinite-scroll-error">加载失败，请重试</p>
+    <p class="infinite-scroll-last">没有更多图片了</p>
+</div>
+{% endif %}
+{% endblock %}

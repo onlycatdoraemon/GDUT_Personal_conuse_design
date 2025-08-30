@@ -1,0 +1,1 @@
+interface为可执行文件，测试实例在main函数里

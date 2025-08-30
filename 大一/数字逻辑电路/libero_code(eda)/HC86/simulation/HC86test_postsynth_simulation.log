@@ -1,0 +1,53 @@
+# Reading D:/libero/Modelsim/tcl/vsim/pref.tcl
+# do run.do
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap postsynth postsynth 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap proasic3 D:/libero/Designer/lib/modelsim/precompiled/vlog/proasic3 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 14:43:28 on Dec 27,2023
+# vlog -reportprogress 300 -vlog01compat -work postsynth D:/experiment/HC86/synthesis/HC86.v 
+# -- Compiling module HC86
+# 
+# Top level modules:
+# 	HC86
+# End time: 14:43:28 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 14:43:29 on Dec 27,2023
+# vlog -reportprogress 300 "+incdir+D:/experiment/HC86/stimulus" -vlog01compat -work postsynth D:/experiment/HC86/stimulus/HC86test.v 
+# -- Compiling module HC86test
+# ** Warning: D:/experiment/HC86/stimulus/HC86test.v(9): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# ** Warning: D:/experiment/HC86/stimulus/HC86test.v(9): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# Top level modules:
+# 	HC86test
+# End time: 14:43:29 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# vsim -L proasic3 -L postsynth -t 1ps postsynth.HC86test 
+# Start time: 14:43:29 on Dec 27,2023
+# //  ModelSim Microsemi 10.5c Jul 21 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading postsynth.HC86test
+# Loading postsynth.HC86
+# Loading proasic3.XOR2
+# Loading proasic3.INBUF
+# Loading proasic3.VCC
+# Loading proasic3.OUTBUF
+# Loading proasic3.GND
+# Loading proasic3.UDP_MUX2
+# End time: 14:43:49 on Dec 27,2023, Elapsed time: 0:00:20
+# Errors: 0, Warnings: 0

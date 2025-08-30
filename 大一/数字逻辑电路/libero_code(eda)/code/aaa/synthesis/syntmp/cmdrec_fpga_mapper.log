@@ -1,0 +1,16 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -prodtype  synplify_pro   -encrypt  -pro  -rundir  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis   -part A3P060  -package VQFP100  -grade STD    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synlog\report\decoder2x4_fpga_mapper.xml  -top_level_module  decoder2x4  -licensetype  synplifypro_actel  -flow mapping  -mp  4  -prjfile  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\scratchproject.prs  -implementation  synthesis  -multisrs  -oedif  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.edn   -freq 100.000   C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synwork\decoder2x4_prem.srd  -sap  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.sap  -otap  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.tap  -omap  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.map  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -sap  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.sap  -ologparam  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\syntmp\decoder2x4.plg  -osyn  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\decoder2x4.srm  -prjdir  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\  -prjname  decoder2x4_syn  -log  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synlog\decoder2x4_fpga_mapper.srr 
+relcom:D:\libero\SynplifyPro\bin64\m_proasic.exe -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade STD -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\decoder2x4_fpga_mapper.xml -top_level_module decoder2x4 -licensetype synplifypro_actel -flow mapping -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -multisrs -oedif ..\decoder2x4.edn -freq 100.000 ..\synwork\decoder2x4_prem.srd -sap ..\decoder2x4.sap -otap ..\decoder2x4.tap -omap ..\decoder2x4.map -devicelib D:\libero\SynplifyPro\lib\proasic\proasic3.v -sap ..\decoder2x4.sap -ologparam decoder2x4.plg -osyn ..\decoder2x4.srm -prjdir ..\ -prjname decoder2x4_syn -log ..\synlog\decoder2x4_fpga_mapper.srr
+rc:0 success:1 runtime:0
+file:..\scratchproject.prs|io:o|time:1700925492|size:1737|exec:0|csum:
+file:..\decoder2x4.edn|io:o|time:1701074593|size:7567|exec:0|csum:
+file:..\synwork\decoder2x4_prem.srd|io:i|time:1701074593|size:1755|exec:0|csum:F2150F3C7D0BC48B8077B905F0FCFCE8
+file:..\decoder2x4.sap|io:o|time:1701074593|size:120|exec:0|csum:
+file:..\decoder2x4.tap|io:o|time:0|size:0|exec:0|csum:
+file:..\decoder2x4.map|io:o|time:1701074593|size:28|exec:0|csum:
+file:D:\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\decoder2x4.sap|io:o|time:1701074593|size:120|exec:0|csum:
+file:decoder2x4.plg|io:o|time:1701074593|size:97|exec:0|csum:
+file:..\decoder2x4.srm|io:o|time:1701074593|size:64608|exec:0|csum:
+file:..\synlog\decoder2x4_fpga_mapper.srr|io:o|time:1701074593|size:7499|exec:0|csum:
+file:D:\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:D:\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

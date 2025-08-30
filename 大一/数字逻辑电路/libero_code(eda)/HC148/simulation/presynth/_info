@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC148/simulation
+vHC148
+!s110 1703666151
+!i10b 1
+!s100 ]dZcz6]PROKW`T9AQn[9f3
+IE=j`:WR3`g<4M]FzC;QFN3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703666019
+8D:/experiment/HC148/hdl/HC148.v
+FD:/experiment/HC148/hdl/HC148.v
+L0 2
+Z2 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703666151.000000
+!s107 D:/experiment/HC148/hdl/HC148.v|
+!s90 -reportprogress|300|-vlog01compat|-work|presynth|D:/experiment/HC148/hdl/HC148.v|
+!s101 -O0
+!i113 1
+Z3 o-vlog01compat -work presynth -O0
+Z4 tCvgOpt 0
+n@h@c148
+vHC148test
+!s110 1703666152
+!i10b 1
+!s100 AOcTCEo`jI=ccH7CO`TdE0
+I8n4cJNbz`<7nEVade^l4z1
+R1
+R0
+w1703666125
+8D:/experiment/HC148/stimulus/HC148test.v
+FD:/experiment/HC148/stimulus/HC148test.v
+L0 4
+R2
+r1
+!s85 0
+31
+!s108 1703666152.000000
+!s107 D:/experiment/HC148/stimulus/HC148test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC148/stimulus|-vlog01compat|-work|presynth|D:/experiment/HC148/stimulus/HC148test.v|
+!s101 -O0
+!i113 1
+R3
+!s92 +incdir+D:/experiment/HC148/stimulus -vlog01compat -work presynth -O0
+R4
+n@h@c148test

@@ -1,0 +1,103 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/do'ra'e'mo'n/Desktop/hc74pro/simulation
+v_74HC74
+!s110 1703686458
+!i10b 1
+!s100 06^Yo_O;Sf4Ie;HG8lc]h1
+IQ_1aOho?nI6F3R3MBgLGl0
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/experiment/hc74pro/simulation
+w1703686221
+Z2 8D:/experiment/hc74pro/hdl/HC74.v
+Z3 FD:/experiment/hc74pro/hdl/HC74.v
+L0 1
+Z4 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703686458.000000
+Z5 !s107 D:/experiment/hc74pro/hdl/HC74.v|
+Z6 !s90 -reportprogress|300|-vlog01compat|-work|presynth|D:/experiment/hc74pro/hdl/HC74.v|
+!s101 -O0
+!i113 1
+Z7 o-vlog01compat -work presynth -O0
+Z8 tCvgOpt 0
+n@_74@h@c74
+vHC74
+!s110 1703687569
+!i10b 1
+!s100 4W=LUUAl2?QH`0a<P0K[83
+I8n><600K:Ekk1CRKgh^Zc2
+R0
+R1
+w1703687423
+R2
+R3
+L0 1
+R4
+r1
+!s85 0
+31
+!s108 1703687569.000000
+R5
+R6
+!s101 -O0
+!i113 1
+R7
+R8
+n@h@c74
+vHC74test
+!s110 1703687570
+!i10b 1
+!s100 f]b>G1RAW;<QEQIgD3mPA2
+IXe]0VmLg<cM>6DS=TLDNI1
+R0
+R1
+w1703687353
+Z9 8D:/experiment/hc74pro/stimulus/test74.v
+Z10 FD:/experiment/hc74pro/stimulus/test74.v
+L0 2
+R4
+r1
+!s85 0
+31
+!s108 1703687570.000000
+!s107 D:/experiment/hc74pro/stimulus/test74.v|
+Z11 !s90 -reportprogress|300|+incdir+D:/experiment/hc74pro/stimulus|-vlog01compat|-work|presynth|D:/experiment/hc74pro/stimulus/test74.v|
+!s101 -O0
+!i113 1
+R7
+Z12 !s92 +incdir+D:/experiment/hc74pro/stimulus -vlog01compat -work presynth -O0
+R8
+n@h@c74test
+vtest74
+!s110 1703685904
+!i10b 1
+!s100 `VP`T5OUC2R9L@QA@Vh2e0
+Ig`jk<ZeMLz4@io[QdPDk41
+R0
+R1
+w1703685866
+R9
+R10
+L0 2
+R4
+r1
+!s85 0
+31
+!s108 1703685904.000000
+!s107 D:/experiment/hc74pro/stimulus/test74.v|
+R11
+!s101 -O0
+!i113 1
+R7
+R12
+R8

@@ -1,0 +1,2 @@
+@W: CL279 :"D:\experiment\HC161\hdl\HC161.v":7:0:7:5|Pruning register bits 3 to 1 of TC[3:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+

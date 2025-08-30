@@ -1,0 +1,14 @@
+PROGRAM EX01;
+VAR A, B;
+BEGIN
+  ELSE;
+  TO;
+  CHAR;
+  FLOAT;
+  *=;
+  /=;
+  ++;
+  --;
+  //;
+  /*;
+END.

@@ -1,0 +1,10 @@
+PROGRAM EX011;
+VAR A,B;
+BEGIN
+  A:=9;
+  B:=2;
+  IF (A * 2) < (B + 6) THEN
+	WRITE(A)
+ ELSE
+	WRITE(B);
+END.

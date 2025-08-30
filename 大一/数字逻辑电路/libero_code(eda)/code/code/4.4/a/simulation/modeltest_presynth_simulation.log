@@ -1,0 +1,56 @@
+# Reading D:/Microsemi/Libero_SoC_v11.9/Modelsim/tcl/vsim/pref.tcl
+# do run.do
+# INFO: Simulation library presynth already exists
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap presynth presynth 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap proasic3 D:/Microsemi/Libero_SoC_v11.9/Designer/lib/modelsim/precompiled/vlog/proasic3 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 22:01:46 on Nov 24,2023
+# vlog -reportprogress 300 -vlog01compat -work presynth E:/Homework/DigitalLogic/34Homework/asset/code/4.4/a/hdl/model.v 
+# -- Compiling module model
+# 
+# Top level modules:
+# 	model
+# End time: 22:01:46 on Nov 24,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 22:01:46 on Nov 24,2023
+# vlog -reportprogress 300 "+incdir+E:/Homework/DigitalLogic/34Homework/asset/code/4.4/a/stimulus" -vlog01compat -work presynth E:/Homework/DigitalLogic/34Homework/asset/code/4.4/a/stimulus/modeltest.v 
+# -- Compiling module modeltest
+# 
+# Top level modules:
+# 	modeltest
+# End time: 22:01:46 on Nov 24,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -L proasic3 -L presynth -t 1ps presynth.modeltest 
+# Start time: 22:01:46 on Nov 24,2023
+# //  ModelSim Microsemi 10.5c Jul 21 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading presynth.modeltest
+# Loading presynth.model
+# time=                   0, a=  0(0000), b=  0(0000), g=0, e=1, s=0
+# time=                5000, a= -7(1001), b=  1(0001), g=0, e=0, s=1
+# time=               15000, a=  5(0101), b=  1(0001), g=1, e=0, s=0
+# time=               30000, a=  3(0011), b=  1(0001), g=1, e=0, s=0
+# time=               50000, a=  1(0001), b=  0(0000), g=1, e=0, s=0
+# time=               75000, a=  1(0001), b= -7(1001), g=1, e=0, s=0
+# time=              105000, a=  1(0001), b=  5(0101), g=0, e=0, s=1
+# time=              150000, a=  1(0001), b=  3(0011), g=0, e=0, s=1
+# time=              200000, a=  0(0000), b=  1(0001), g=0, e=0, s=1
+# A time value could not be extracted from the current line
+# End time: 22:04:34 on Nov 24,2023, Elapsed time: 0:02:48
+# Errors: 0, Warnings: 0

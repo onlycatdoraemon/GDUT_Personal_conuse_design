@@ -1,0 +1,2 @@
+@W: CL118 :"D:\experiment\HC4511\hdl\HC4511.v":8:8:8:9|Latch generated from always block for signal L[6:0]; possible missing assignment in an if or case statement.
+

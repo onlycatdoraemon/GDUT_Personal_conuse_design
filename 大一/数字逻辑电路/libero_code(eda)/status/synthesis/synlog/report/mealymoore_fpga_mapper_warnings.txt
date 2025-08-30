@@ -1,0 +1,2 @@
+@W: BN132 :"d:\experiment\status\hdl\status.v":163:0:163:5|Removing sequential instance tbmo2.D_out_moore_1[2] because it is equivalent to instance tbmo2.current_state[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: MT420 |Found inferred clock mealymoore|clk with period 10.00ns. Please declare a user-defined clock on object "p:clk"

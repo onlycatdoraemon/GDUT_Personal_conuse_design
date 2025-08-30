@@ -1,0 +1,55 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/simulation
+vmodel
+Z1 !s110 1700840553
+!i10b 1
+!s100 UQXIPdP>_QEWH;C1miT^J3
+IAgKWmbcHf`LPMWB`7E1E]1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1700840540
+8E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/hdl/model.v
+FE:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/hdl/model.v
+L0 21
+Z3 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1700840552.000000
+!s107 E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/hdl/model.v|
+!s90 -reportprogress|300|-vlog01compat|-work|presynth|E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/hdl/model.v|
+!s101 -O0
+!i113 1
+Z4 o-vlog01compat -work presynth -O0
+Z5 tCvgOpt 0
+vmodeltest
+R1
+!i10b 1
+!s100 fPB;YiGTEnio>15`ecLT13
+I@fo=7Z;=S3Re3BX@M8ZTo1
+R2
+R0
+w1700840537
+8E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus/modeltest.v
+FE:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus/modeltest.v
+L0 30
+R3
+r1
+!s85 0
+31
+!s108 1700840553.000000
+!s107 E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus/modeltest.v|
+!s90 -reportprogress|300|+incdir+E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus|-vlog01compat|-work|presynth|E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus/modeltest.v|
+!s101 -O0
+!i113 1
+R4
+!s92 +incdir+E:/Homework/DigitalLogic/34Homework/asset/code/4.7/a/stimulus -vlog01compat -work presynth -O0
+R5

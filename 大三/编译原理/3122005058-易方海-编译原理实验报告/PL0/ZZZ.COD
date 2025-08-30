@@ -1,0 +1,15 @@
+=== COMPILE PL0 ===
+  0 PROGRAM EX02; 
+  0 VAR A; 
+  1 BEGIN 
+  2   A:=55; 
+  4   A *= 3; 
+  8   WRITE(A); 
+ 11   A /= 3; 
+ 15   WRITE(A); 
+ 18 END. 
+~~~ RUN PL0 ~~~
+165
+55
+~~~ END PL0 ~~~
+

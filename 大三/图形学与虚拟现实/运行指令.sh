@@ -1,0 +1,1 @@
+gcc -I D:\freeglut\x86_64-w64-mingw32\include -L D:\freeglut\x86_64-w64-mingw32\lib example.c -o example.exe -lfreeglut -lopengl32 -lglu32 -Wl,--subsystem,windows

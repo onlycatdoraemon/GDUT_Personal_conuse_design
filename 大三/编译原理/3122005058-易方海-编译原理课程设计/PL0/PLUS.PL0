@@ -1,0 +1,15 @@
+PROGRAM D02;
+VAR A,B,C;
+BEGIN
+  A:=9;
+  C:=1;
+  --A;
+  B:=10;
+  ++B;
+  WRITE(A);
+  WRITE(B);
+  C*=A;
+  WRITE(C++);
+  WRITE(C--);
+  WRITE(C);
+END.

@@ -1,0 +1,23 @@
+
+Starting:    D:\libero\SynplifyPro\bin64\mbin\synplify.exe
+Install:     D:\libero\SynplifyPro
+Hostname:    ONLYCATDORAEMON
+Date:        Wed Dec 27 19:23:06 2023
+Version:     L-2016.09M-SP1-5
+
+Arguments:   -product synplify_pro HC283_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel node-locked 
+Licensed Vendor: actel
+License Option: actel_oem
+
+
+
+auto_infer_blackbox is not supported in current product.
+TCL script complete: "HC283_syn.tcl"
+New HDL Analyst: enabled
+Note: Opening local project RTL file 'D:\experiment\HC283\synthesis\HC283.srs'
+exit status=0
+License checkin: synplifypro_actel

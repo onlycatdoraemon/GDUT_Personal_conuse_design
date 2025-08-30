@@ -1,0 +1,2 @@
+@E: CL172 :"D:\experiment\status\hdl\status.v":17:15:17:25|Only one always block can assign a given variable D_out_mealy[2:0]
+

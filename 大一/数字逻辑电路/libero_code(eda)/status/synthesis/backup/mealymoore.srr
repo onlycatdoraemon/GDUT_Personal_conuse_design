@@ -1,0 +1,489 @@
+#Build: Synplify Pro L-2016.09M-SP1-5, Build 264R, Oct 26 2017
+#install: D:\libero\SynplifyPro
+#OS: Windows 8 6.2
+#Hostname: ONLYCATDORAEMON
+
+# Wed Dec 27 23:29:10 2023
+
+#Implementation: synthesis
+
+Synopsys HDL Compiler, version comp2016q4p1, Build 512R, built Oct 26 2017
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+Synopsys Verilog Compiler, version comp2016q4p1, Build 517R, built Oct 30 2017
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+@I::"D:\libero\SynplifyPro\lib\proasic\proasic3.v" (library work)
+@I::"D:\libero\SynplifyPro\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"D:\libero\SynplifyPro\lib\vlog\umr_capim.v" (library snps_haps)
+@I::"D:\libero\SynplifyPro\lib\vlog\scemi_objects.v" (library snps_haps)
+@I::"D:\libero\SynplifyPro\lib\vlog\scemi_pipes.svh" (library snps_haps)
+@I::"D:\experiment\status\hdl\status.v" (library work)
+Verilog syntax check successful!
+Selecting top level module mealymoore
+@N: CG364 :"D:\experiment\status\hdl\status.v":16:7:16:20|Synthesizing module vend_mealy_reg in library work.
+
+@N: CG364 :"D:\experiment\status\hdl\status.v":99:7:99:20|Synthesizing module vend_moore_reg in library work.
+
+@N: CG364 :"D:\experiment\status\hdl\status.v":3:7:3:16|Synthesizing module mealymoore in library work.
+
+@N: CL201 :"D:\experiment\status\hdl\status.v":109:0:109:5|Trying to extract state machine for register current_state.
+Extracted state machine for register current_state
+State machine has 5 reachable states with original encodings of:
+   00001
+   00010
+   00100
+   01000
+   10000
+@N: CL201 :"D:\experiment\status\hdl\status.v":27:0:27:5|Trying to extract state machine for register current_state.
+Extracted state machine for register current_state
+State machine has 4 reachable states with original encodings of:
+   0001
+   0010
+   0100
+   1000
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 70MB peak: 71MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Wed Dec 27 23:29:10 2023
+
+###########################################################]
+Synopsys Netlist Linker, version comp2016q4p1, Build 512R, built Oct 26 2017
+@N|Running in 64-bit mode
+@N: NF107 :"D:\experiment\status\hdl\status.v":3:7:3:16|Selected library: work cell: mealymoore view verilog as top level
+@N: NF107 :"D:\experiment\status\hdl\status.v":3:7:3:16|Selected library: work cell: mealymoore view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 67MB peak: 68MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Wed Dec 27 23:29:12 2023
+
+###########################################################]
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 3MB peak: 4MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Wed Dec 27 23:29:12 2023
+
+###########################################################]
+Synopsys Netlist Linker, version comp2016q4p1, Build 512R, built Oct 26 2017
+@N|Running in 64-bit mode
+@N: NF107 :"D:\experiment\status\hdl\status.v":3:7:3:16|Selected library: work cell: mealymoore view verilog as top level
+@N: NF107 :"D:\experiment\status\hdl\status.v":3:7:3:16|Selected library: work cell: mealymoore view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 67MB peak: 68MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Wed Dec 27 23:29:13 2023
+
+###########################################################]
+Pre-mapping Report
+
+# Wed Dec 27 23:29:15 2023
+
+Synopsys Microsemi Technology Pre-mapping, Version mapact, Build 2172R, Built Oct 30 2017 10:54:39
+Copyright (C) 1994-2017 Synopsys, Inc. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09M-SP1-5
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 99MB)
+
+@A: MF827 |No constraint file specified.
+@L: D:\experiment\status\synthesis\mealymoore_scck.rpt 
+Printing clock  summary report in "D:\experiment\status\synthesis\mealymoore_scck.rpt" file 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 102MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 102MB)
+
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+
+
+Clock Summary
+*****************
+
+Start              Requested     Requested     Clock        Clock                   Clock
+Clock              Frequency     Period        Type         Group                   Load 
+-----------------------------------------------------------------------------------------
+mealymoore|clk     100.0 MHz     10.000        inferred     Inferred_clkgroup_0     13   
+=========================================================================================
+
+@W: MT530 :"d:\experiment\status\hdl\status.v":87:0:87:5|Found inferred clock mealymoore|clk which controls 13 sequential elements including tbmi1.D_out_reg_mealy_adv. This clock has no specified timing constraint which may adversely impact design performance. 
+
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file D:\experiment\status\synthesis\mealymoore.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+Encoding state machine current_state[3:0] (in view: work.vend_mealy_reg(verilog))
+original code -> new code
+   0001 -> 00
+   0010 -> 01
+   0100 -> 10
+   1000 -> 11
+@N: MO225 :"d:\experiment\status\hdl\status.v":27:0:27:5|There are no possible illegal states for state machine current_state[3:0] (in view: work.vend_mealy_reg(verilog)); safe FSM implementation is not required.
+Encoding state machine current_state[4:0] (in view: work.vend_moore_reg(verilog))
+original code -> new code
+   00001 -> 00001
+   00010 -> 00010
+   00100 -> 00100
+   01000 -> 01000
+   10000 -> 10000
+None
+None
+
+Finished constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 23MB peak: 109MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Wed Dec 27 23:29:15 2023
+
+###########################################################]
+Map & Optimize Report
+
+# Wed Dec 27 23:29:15 2023
+
+Synopsys Microsemi Technology Mapper, Version mapact, Build 2172R, Built Oct 30 2017 10:54:39
+Copyright (C) 1994-2017 Synopsys, Inc. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09M-SP1-5
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 99MB)
+
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+Encoding state machine current_state[3:0] (in view: work.vend_mealy_reg(verilog))
+original code -> new code
+   0001 -> 00
+   0010 -> 01
+   0100 -> 10
+   1000 -> 11
+@N: MO225 :"d:\experiment\status\hdl\status.v":27:0:27:5|There are no possible illegal states for state machine current_state[3:0] (in view: work.vend_mealy_reg(verilog)); safe FSM implementation is not required.
+Encoding state machine current_state[4:0] (in view: work.vend_moore_reg(verilog))
+original code -> new code
+   00001 -> 00001
+   00010 -> 00010
+   00100 -> 00100
+   01000 -> 01000
+   10000 -> 10000
+
+Starting factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+@W: BN132 :"d:\experiment\status\hdl\status.v":172:0:172:5|Removing sequential instance tbmo2.D_out_reg_moore_adv because it is equivalent to instance tbmo2.current_state[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+
+Finished factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Starting gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+
+Finished gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 107MB peak: 109MB)
+
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+@N: FP130 |Promoting Net clk_c on CLKBUF  clk_pad 
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+
+@S |Clock Optimization Summary
+
+
+#### START OF CLOCK OPTIMIZATION REPORT #####[
+
+Clock optimization not enabled
+1 non-gated/non-generated clock tree(s) driving 10 clock pin(s) of sequential element(s)
+0 gated/generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 instances converted, 0 sequential instances remain driven by gated/generated clocks
+
+=============================== Non-Gated/Non-Generated Clocks ===============================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance       
+----------------------------------------------------------------------------------------------
+@K:CKID0001       clk                 port                   10         tbmo2.current_state[4]
+==============================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######]
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+Writing Analyst data base D:\experiment\status\synthesis\synwork\mealymoore_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+Writing EDIF Netlist and constraint files
+L-2016.09M-SP1-5
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+@W: MT420 |Found inferred clock mealymoore|clk with period 10.00ns. Please declare a user-defined clock on object "p:clk"
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Wed Dec 27 23:29:16 2023
+#
+
+
+Top view:               mealymoore
+Library name:           PA3
+Operating conditions:   COMWC-1 ( T = 70.0, V = 1.42, P = 1.48, tree_type = balanced_tree )
+Requested Frequency:    100.0 MHz
+Wire load mode:         top
+Wire load model:        proasic3
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 5.253
+
+                   Requested     Estimated     Requested     Estimated               Clock        Clock              
+Starting Clock     Frequency     Frequency     Period        Period        Slack     Type         Group              
+---------------------------------------------------------------------------------------------------------------------
+mealymoore|clk     100.0 MHz     210.7 MHz     10.000        4.747         5.253     inferred     Inferred_clkgroup_0
+=====================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                          |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+----------------------------------------------------------------------------------------------------------------------
+Starting        Ending          |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+----------------------------------------------------------------------------------------------------------------------
+mealymoore|clk  mealymoore|clk  |  10.000      5.253  |  No paths    -      |  No paths    -      |  No paths    -    
+======================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: mealymoore|clk
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                           Starting                                                   Arrival          
+Instance                   Reference          Type       Pin     Net                  Time        Slack
+                           Clock                                                                       
+-------------------------------------------------------------------------------------------------------
+tbmo2.current_state[1]     mealymoore|clk     DFN1C1     Q       current_state[1]     0.627       5.253
+tbmo2.current_state[3]     mealymoore|clk     DFN1C1     Q       current_state[3]     0.627       5.439
+tbmo2.current_state[2]     mealymoore|clk     DFN1C1     Q       current_state[2]     0.627       5.557
+tbmi1.current_state[1]     mealymoore|clk     DFN1C1     Q       current_state[1]     0.627       5.974
+tbmo2.current_state[4]     mealymoore|clk     DFN1C1     Q       d_out_moore_c_c      0.627       6.165
+tbmi1.current_state[0]     mealymoore|clk     DFN1C1     Q       current_state[0]     0.627       6.486
+tbmo2.current_state[0]     mealymoore|clk     DFN1P1     Q       current_state[0]     0.627       7.118
+=======================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                              Starting                                                            Required          
+Instance                      Reference          Type       Pin     Net                           Time         Slack
+                              Clock                                                                                 
+--------------------------------------------------------------------------------------------------------------------
+tbmo2.current_state[3]        mealymoore|clk     DFN1C1     D       current_state_ns[3]           9.512        5.253
+tbmo2.current_state[4]        mealymoore|clk     DFN1C1     D       next_state[4]                 9.512        5.439
+tbmi1.D_out_reg_mealy_adv     mealymoore|clk     DFN1C1     D       D_out_reg_mealy_adv_RNO       9.512        5.974
+tbmo2.current_state[0]        mealymoore|clk     DFN1P1     D       current_state_ns[0]           9.542        6.109
+tbmo2.current_state[2]        mealymoore|clk     DFN1C1     D       current_state_ns_i[2]         9.512        6.267
+tbmi1.current_state[0]        mealymoore|clk     DFN1C1     D       current_state_ns_i[0]         9.542        6.355
+tbmi1.current_state[1]        mealymoore|clk     DFN1C1     D       current_state_ns_i[1]         9.512        6.486
+tbmi1.D_out_reg_mealy         mealymoore|clk     DFN1C1     D       d_out_mealy_c                 9.512        6.504
+tbmo2.current_state[1]        mealymoore|clk     DFN1C1     D       current_state_ns_i_0_0[1]     9.542        6.920
+tbmo2.D_out_reg_moore         mealymoore|clk     DFN1C1     D       d_out_moore_c_c               9.512        7.797
+====================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            0.488
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.512
+
+    - Propagation time:                      4.259
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     5.253
+
+    Number of logic level(s):                3
+    Starting point:                          tbmo2.current_state[1] / Q
+    Ending point:                            tbmo2.current_state[3] / D
+    The start point is clocked by            mealymoore|clk [rising] on pin CLK
+    The end   point is clocked by            mealymoore|clk [rising] on pin CLK
+
+Instance / Net                              Pin      Pin               Arrival     No. of    
+Name                             Type       Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------------
+tbmo2.current_state[1]           DFN1C1     Q        Out     0.627     0.627       -         
+current_state[1]                 Net        -        -       1.089     -           5         
+tbmo2.current_state_ns_a2[3]     NOR3B      A        In      -         1.716       -         
+tbmo2.current_state_ns_a2[3]     NOR3B      Y        Out     0.546     2.261       -         
+N_91                             Net        -        -       0.274     -           1         
+tbmo2.current_state_ns_1[3]      OR3        C        In      -         2.535       -         
+tbmo2.current_state_ns_1[3]      OR3        Y        Out     0.639     3.174       -         
+current_state_ns_1[3]            Net        -        -       0.274     -           1         
+tbmo2.current_state_ns[3]        AO1A       C        In      -         3.447       -         
+tbmo2.current_state_ns[3]        AO1A       Y        Out     0.538     3.986       -         
+current_state_ns[3]              Net        -        -       0.274     -           1         
+tbmo2.current_state[3]           DFN1C1     D        In      -         4.259       -         
+=============================================================================================
+Total path delay (propagation time + setup) of 4.747 is 2.838(59.8%) logic and 1.909(40.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+None
+
+Finished final timing analysis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 108MB peak: 109MB)
+
+--------------------------------------------------------------------------------
+Target Part: A3P060_VQFP100_-1
+Report for cell mealymoore.verilog
+  Core Cell usage:
+              cell count     area count*area
+               AO1     2      1.0        2.0
+              AO1A     2      1.0        2.0
+              AO1D     1      1.0        1.0
+              AOI1     1      1.0        1.0
+               GND     3      0.0        0.0
+              MAJ3     1      1.0        1.0
+             MIN3X     1      1.0        1.0
+             NOR2A     2      1.0        2.0
+             NOR2B     3      1.0        3.0
+              NOR3     3      1.0        3.0
+             NOR3A     2      1.0        2.0
+             NOR3B     3      1.0        3.0
+              OA1B     1      1.0        1.0
+               OR2     1      1.0        1.0
+               OR3     1      1.0        1.0
+               VCC     3      0.0        0.0
+              XA1B     1      1.0        1.0
+
+
+            DFN1C1     9      1.0        9.0
+            DFN1P1     1      1.0        1.0
+                   -----          ----------
+             TOTAL    41                35.0
+
+
+  IO Cell usage:
+              cell count
+            CLKBUF     1
+             INBUF     3
+            OUTBUF     6
+                   -----
+             TOTAL    10
+
+
+Core Cells         : 35 of 1536 (2%)
+IO Cells           : 10
+
+  RAM/ROM Usage Summary
+Block Rams : 0 of 4 (0%)
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 24MB peak: 109MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Wed Dec 27 23:29:16 2023
+
+###########################################################]

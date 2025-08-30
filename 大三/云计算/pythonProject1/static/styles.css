@@ -1,0 +1,66 @@
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid-sizer,
+.grid-item {
+  width: 33.333%; /* 3列布局 */
+}
+
+@media (max-width: 768px) {
+  .grid-sizer,
+  .grid-item {
+    width: 50%; /* 2列布局 */
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-sizer,
+  .grid-item {
+    width: 100%; /* 1列布局 */
+  }
+}
+
+.grid-item {
+  margin-bottom: 16px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.grid-item img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.grid-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Infinite Scroll 状态样式 */
+.page-load-status {
+  text-align: center;
+  padding: 20px;
+}
+
+.infinite-scroll-request,
+.infinite-scroll-error,
+.infinite-scroll-last {
+  display: none;
+}
+
+.infinite-scroll-request {
+  display: block;
+}
+
+.infinite-scroll-error {
+  display: block;
+  color: red;
+}
+
+.infinite-scroll-last {
+  display: block;
+  color: green;
+}

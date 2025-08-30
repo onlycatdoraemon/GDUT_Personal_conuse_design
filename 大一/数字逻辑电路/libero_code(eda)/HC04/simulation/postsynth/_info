@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC04/simulation
+vHC04
+!s110 1703657044
+!i10b 1
+!s100 5FD>Pk>B`RUYkX?lHJUcY1
+IViPKFL9<S<nB^B]ZPZbjm2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703657038
+8D:/experiment/HC04/synthesis/HC04.v
+FD:/experiment/HC04/synthesis/HC04.v
+L0 5
+Z2 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703657044.000000
+!s107 D:/experiment/HC04/synthesis/HC04.v|
+!s90 -reportprogress|300|-vlog01compat|-work|postsynth|D:/experiment/HC04/synthesis/HC04.v|
+!s101 -O0
+!i113 1
+Z3 o-vlog01compat -work postsynth -O0
+Z4 tCvgOpt 0
+n@h@c04
+vHC04test
+!s110 1703657045
+!i10b 1
+!s100 `c=ERM2=A=30>3W1n_Pn]1
+IZKXgzlB]A`<M]iiPK8BJ51
+R1
+R0
+w1703656761
+8D:/experiment/HC04/stimulus/HC04test.v
+FD:/experiment/HC04/stimulus/HC04test.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1703657045.000000
+!s107 D:/experiment/HC04/stimulus/HC04test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC04/stimulus|-vlog01compat|-work|postsynth|D:/experiment/HC04/stimulus/HC04test.v|
+!s101 -O0
+!i113 1
+R3
+!s92 +incdir+D:/experiment/HC04/stimulus -vlog01compat -work postsynth -O0
+R4
+n@h@c04test

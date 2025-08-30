@@ -1,0 +1,12 @@
+[Library]
+others = $MODEL_TECH/../modelsim.ini
+proasic3 = D:/libero/Designer/lib/modelsim/precompiled/vlog/proasic3
+syncad_vhdl_lib = D:\libero\Designer/lib/actel/syncad_vhdl_lib
+
+presynth = presynth
+postsynth = postsynth
+[vcom]
+VHDL93 = 1
+
+[vsim]
+IterationLimit = 5000

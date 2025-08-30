@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  HC02  -multisrs  D:\experiment\HC02\synthesis\synwork\HC02_comp.srs  -osyn  D:\experiment\HC02\synthesis\synwork\HC02_mult.srs  -log  D:\experiment\HC02\synthesis\synlog\HC02_multi_srs_gen.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top HC02 -multisrs ..\synwork\HC02_comp.srs -osyn ..\synwork\HC02_mult.srs -log ..\synlog\HC02_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\HC02_comp.srs|io:i|time:1703654689|size:1602|exec:0|csum:AF4597DAEA0189A052A0C054BC5FDAED
+file:..\synwork\HC02_mult.srs|io:o|time:1703654691|size:1403|exec:0|csum:
+file:..\synlog\HC02_multi_srs_gen.srr|io:o|time:1703654691|size:409|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

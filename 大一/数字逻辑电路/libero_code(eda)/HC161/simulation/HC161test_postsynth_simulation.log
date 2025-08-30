@@ -1,0 +1,275 @@
+# Reading D:/libero/Modelsim/tcl/vsim/pref.tcl
+# do run.do
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap postsynth postsynth 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap proasic3 D:/libero/Designer/lib/modelsim/precompiled/vlog/proasic3 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 23:15:08 on Dec 27,2023
+# vlog -reportprogress 300 -vlog01compat -work postsynth D:/experiment/HC161/synthesis/HC161.v 
+# -- Compiling module HC161
+# 
+# Top level modules:
+# 	HC161
+# End time: 23:15:08 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 23:15:08 on Dec 27,2023
+# vlog -reportprogress 300 "+incdir+D:/experiment/HC161/stimulus" -vlog01compat -work postsynth D:/experiment/HC161/stimulus/HC161test.v 
+# -- Compiling module HC161test
+# 
+# Top level modules:
+# 	HC161test
+# End time: 23:15:08 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -L proasic3 -L postsynth -t 1ps postsynth.HC161test 
+# Start time: 23:15:08 on Dec 27,2023
+# //  ModelSim Microsemi 10.5c Jul 21 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading postsynth.HC161test
+# Loading postsynth.HC161
+# Loading proasic3.XOR2
+# Loading proasic3.MX2
+# Loading proasic3.NOR2B
+# Loading proasic3.DFN1
+# Loading proasic3.VCC
+# Loading proasic3.INBUF
+# Loading proasic3.OUTBUF
+# Loading proasic3.NOR3B
+# Loading proasic3.OR2B
+# Loading proasic3.GND
+# Loading proasic3.NOR3C
+# Loading proasic3.AND2
+# Loading proasic3.CLKBUF
+# Loading proasic3.UDP_MUX2
+# Loading proasic3.Dffpr
+#                    0	MR_N=0,Clk=1,CEP=0,CET=0,PE_N=1,D=1100,Q=xxxx,TC=xxxx
+#                    0	MR_N=0,Clk=1,CEP=0,CET=0,PE_N=1,D=1100,Q=xxxx,TC=000x
+#                    5	MR_N=1,Clk=0,CEP=0,CET=0,PE_N=0,D=1100,Q=xxxx,TC=000x
+#                   10	MR_N=1,Clk=1,CEP=0,CET=0,PE_N=0,D=1100,Q=xxxx,TC=000x
+#                   10	MR_N=1,Clk=1,CEP=0,CET=0,PE_N=0,D=1100,Q=1100,TC=000x
+#                   15	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=1100,TC=000x
+#                   20	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1100,TC=000x
+#                   20	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1101,TC=0000
+#                   25	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=1101,TC=0000
+#                   30	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1101,TC=0000
+#                   30	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1110,TC=0000
+#                   35	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=1110,TC=0000
+#                   40	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1110,TC=0000
+#                   40	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1111,TC=0000
+#                   45	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=1111,TC=0000
+#                   50	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=1111,TC=0000
+#                   50	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=0000,TC=0001
+#                   55	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=0000,TC=0001
+#                   60	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=0000,TC=0001
+#                   60	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=0001,TC=0000
+#                   65	MR_N=1,Clk=0,CEP=1,CET=1,PE_N=1,D=0000,Q=0001,TC=0000
+#                   70	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=0001,TC=0000
+#                   70	MR_N=1,Clk=1,CEP=1,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                   75	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                   80	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                   85	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                   90	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                   95	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  100	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  105	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  110	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  115	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  120	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  125	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  130	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  135	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  140	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  145	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  150	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  155	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  160	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  165	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  170	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  175	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  180	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  185	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  190	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  195	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  200	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  205	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  210	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  215	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  220	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  225	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  230	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  235	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  240	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  245	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  250	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  255	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  260	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  265	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  270	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  275	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  280	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  285	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  290	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  295	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  300	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  305	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  310	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  315	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  320	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  325	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  330	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  335	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  340	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  345	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  350	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  355	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  360	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  365	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  370	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  375	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  380	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  385	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  390	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  395	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  400	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  405	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  410	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  415	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  420	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  425	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  430	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  435	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  440	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  445	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  450	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  455	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  460	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  465	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  470	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  475	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  480	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  485	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  490	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  495	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  500	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  505	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  510	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  515	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  520	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  525	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  530	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  535	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  540	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  545	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  550	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  555	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  560	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  565	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  570	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  575	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  580	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  585	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  590	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  595	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  600	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  605	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  610	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  615	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  620	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  625	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  630	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  635	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  640	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  645	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  650	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  655	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  660	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  665	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  670	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  675	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  680	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  685	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  690	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  695	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  700	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  705	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  710	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  715	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  720	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  725	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  730	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  735	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  740	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  745	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  750	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  755	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  760	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  765	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  770	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  775	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  780	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  785	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  790	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  795	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  800	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  805	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  810	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  815	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  820	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  825	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  830	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  835	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  840	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  845	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  850	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  855	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  860	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  865	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  870	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  875	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  880	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  885	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  890	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  895	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  900	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  905	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  910	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  915	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  920	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  925	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  930	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  935	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  940	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  945	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  950	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  955	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  960	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  965	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  970	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  975	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  980	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  985	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  990	MR_N=1,Clk=1,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+#                  995	MR_N=1,Clk=0,CEP=0,CET=1,PE_N=1,D=0000,Q=0010,TC=0000
+# WARNING: No extended dataflow license exists
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# End time: 23:16:13 on Dec 27,2023, Elapsed time: 0:01:05
+# Errors: 6, Warnings: 1

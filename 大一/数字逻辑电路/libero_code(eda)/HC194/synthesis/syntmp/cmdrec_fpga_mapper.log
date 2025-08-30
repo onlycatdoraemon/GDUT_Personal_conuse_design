@@ -1,0 +1,16 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -prodtype  synplify_pro   -encrypt  -pro  -rundir  D:\experiment\HC194\synthesis   -part A3P060  -package VQFP100  -grade -1    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile D:\experiment\HC194\synthesis\synlog\report\HC194_fpga_mapper.xml  -top_level_module  HC194  -licensetype  synplifypro_actel  -flow mapping  -mp  4  -prjfile  D:\experiment\HC194\synthesis\scratchproject.prs  -implementation  synthesis  -multisrs  -oedif  D:\experiment\HC194\synthesis\HC194.edn   -freq 100.000   D:\experiment\HC194\synthesis\synwork\HC194_prem.srd  -sap  D:\experiment\HC194\synthesis\HC194.sap  -otap  D:\experiment\HC194\synthesis\HC194.tap  -omap  D:\experiment\HC194\synthesis\HC194.map  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -sap  D:\experiment\HC194\synthesis\HC194.sap  -ologparam  D:\experiment\HC194\synthesis\syntmp\HC194.plg  -osyn  D:\experiment\HC194\synthesis\HC194.srm  -prjdir  D:\experiment\HC194\synthesis\  -prjname  HC194_syn  -log  D:\experiment\HC194\synthesis\synlog\HC194_fpga_mapper.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade -1 -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\HC194_fpga_mapper.xml -top_level_module HC194 -licensetype synplifypro_actel -flow mapping -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -multisrs -oedif ..\HC194.edn -freq 100.000 ..\synwork\HC194_prem.srd -sap ..\HC194.sap -otap ..\HC194.tap -omap ..\HC194.map -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -sap ..\HC194.sap -ologparam HC194.plg -osyn ..\HC194.srm -prjdir ..\ -prjname HC194_syn -log ..\synlog\HC194_fpga_mapper.srr
+rc:1 success:1 runtime:0
+file:..\scratchproject.prs|io:o|time:1703689549|size:1669|exec:0|csum:
+file:..\HC194.edn|io:o|time:1703689551|size:16280|exec:0|csum:
+file:..\synwork\HC194_prem.srd|io:i|time:1703689551|size:2402|exec:0|csum:D856685A77581DE82DE420F5ED42A670
+file:..\HC194.sap|io:o|time:1703689551|size:271|exec:0|csum:
+file:..\HC194.tap|io:o|time:0|size:0|exec:0|csum:
+file:..\HC194.map|io:o|time:1703689551|size:28|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\HC194.sap|io:o|time:1703689551|size:271|exec:0|csum:
+file:HC194.plg|io:o|time:1703689551|size:321|exec:0|csum:
+file:..\HC194.srm|io:o|time:1703689551|size:67916|exec:0|csum:
+file:..\synlog\HC194_fpga_mapper.srr|io:o|time:1703689551|size:12646|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

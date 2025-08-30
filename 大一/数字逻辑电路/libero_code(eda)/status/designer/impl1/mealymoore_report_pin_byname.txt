@@ -1,0 +1,22 @@
+*****************************************************************
+Pin Report - Date: Thu Dec 28 22:50:21 2023 Pinchecksum: NOT-AVAILABLE
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: mealymoore
+Family: ProASIC3
+Die: A3P060
+Package: 100 VQFP
+*****************************************************************
+Port           |Pin |Fixed |Function      |I/O Std |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+---------------|----|------|--------------|--------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+clk             61   No     GCB2/IO42RSB0  LVTTL    ---                ---   None           ---   ---               No           No
+d_in[0]         98   No     GAA0/IO02RSB0  LVTTL    ---                ---   None           ---   ---               No           No
+d_in[1]         15   No     GFA1/IO84RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+d_out_mealy[0]  27   No     GEB2/IO70RSB1  LVTTL    12                 High  None           No    35                No           No
+d_out_mealy[1]  16   No     GFA2/IO83RSB1  LVTTL    12                 High  None           No    35                No           No
+d_out_mealy[2]  29   No     IO68RSB1       LVTTL    12                 High  None           No    35                No           No
+d_out_moore[0]  96   No     GAB0/IO04RSB0  LVTTL    12                 High  None           No    35                No           No
+d_out_moore[1]  35   No     IO62RSB1       LVTTL    12                 High  None           No    35                No           No
+d_out_moore[2]  95   No     GAB1/IO05RSB0  LVTTL    12                 High  None           No    35                No           No
+reset           97   No     GAA1/IO03RSB0  LVTTL    ---                ---   None           ---   ---               No           No

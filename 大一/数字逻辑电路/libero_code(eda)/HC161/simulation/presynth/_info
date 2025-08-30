@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC161/simulation
+vHC161
+Z1 !s110 1703689894
+!i10b 1
+!s100 HEgCzln:`:;W38:nZ:];L2
+I<0PiV9:YGdMhO[Cz5EAC;0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703689798
+8D:/experiment/HC161/hdl/HC161.v
+FD:/experiment/HC161/hdl/HC161.v
+L0 2
+Z3 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703689893.000000
+!s107 D:/experiment/HC161/hdl/HC161.v|
+!s90 -reportprogress|300|-vlog01compat|-work|presynth|D:/experiment/HC161/hdl/HC161.v|
+!s101 -O0
+!i113 1
+Z4 o-vlog01compat -work presynth -O0
+Z5 tCvgOpt 0
+n@h@c161
+vHC161test
+R1
+!i10b 1
+!s100 minzmzc6;=be?h8[?AYRe3
+IU=nm7R`0NiO@OeIKFN@W71
+R2
+R0
+w1703689874
+8D:/experiment/HC161/stimulus/HC161test.v
+FD:/experiment/HC161/stimulus/HC161test.v
+L0 4
+R3
+r1
+!s85 0
+31
+!s108 1703689894.000000
+!s107 D:/experiment/HC161/stimulus/HC161test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC161/stimulus|-vlog01compat|-work|presynth|D:/experiment/HC161/stimulus/HC161test.v|
+!s101 -O0
+!i113 1
+R4
+!s92 +incdir+D:/experiment/HC161/stimulus -vlog01compat -work presynth -O0
+R5
+n@h@c161test

@@ -1,0 +1,16 @@
+*****************************************************************
+Pin Report - Date: Sun Nov 26 23:07:15 2023 UNCOMPLETED LAYOUT
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: model41
+Family: ProASIC3
+Die: A3P060
+Package: 100 VQFP
+*****************************************************************
+Port |Pin        |Fixed      |Function |I/O Std |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+-----|-----------|-----------|---------|--------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+inA   Unassigned  Unassigned            LVTTL    ---                ---   None           ---   ---               No           No
+inB   Unassigned  Unassigned            LVTTL    ---                ---   None           ---   ---               No           No
+inC   Unassigned  Unassigned            LVTTL    ---                ---   None           ---   ---               No           No
+outY  Unassigned  Unassigned            LVTTL    12                 High  None           No    35                No           No

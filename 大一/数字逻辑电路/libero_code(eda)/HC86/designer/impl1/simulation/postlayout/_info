@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC86/simulation
+vHC86
+Z1 !s110 1703659441
+!i10b 1
+!s100 13F>TIZ[zd=ghOV1K?TGn0
+I>ZJzc?JYTXGXU0zaGg9@30
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703659435
+8D:/experiment/HC86/designer/impl1/HC86_ba.v
+FD:/experiment/HC86/designer/impl1/HC86_ba.v
+L0 6
+Z3 OW;L;10.5c;63
+r1
+!s85 0
+31
+Z4 !s108 1703659441.000000
+!s107 D:/experiment/HC86/designer/impl1/HC86_ba.v|
+!s90 -reportprogress|300|-vlog01compat|-work|postlayout|D:/experiment/HC86/designer/impl1/HC86_ba.v|
+!s101 -O0
+!i113 1
+Z5 o-vlog01compat -work postlayout -O0
+Z6 tCvgOpt 0
+n@h@c86
+vHC86test
+R1
+!i10b 1
+!s100 h5H4?jKNH><Bm79_zhm5@1
+I@dO`hiYiMC5YWJm<3Dk0>3
+R2
+R0
+w1703659257
+8D:/experiment/HC86/stimulus/HC86test.v
+FD:/experiment/HC86/stimulus/HC86test.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/experiment/HC86/stimulus/HC86test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC86/stimulus|-vlog01compat|-work|postlayout|D:/experiment/HC86/stimulus/HC86test.v|
+!s101 -O0
+!i113 1
+R5
+!s92 +incdir+D:/experiment/HC86/stimulus -vlog01compat -work postlayout -O0
+R6
+n@h@c86test

@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  decoder2x4  -multisrs  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synwork\decoder2x4_comp.srs  -osyn  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synwork\decoder2x4_mult.srs  -log  C:\Users\do'ra'e'mo'n\Desktop\aaa\synthesis\synlog\decoder2x4_multi_srs_gen.srr 
+relcom:D:\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top decoder2x4 -multisrs ..\synwork\decoder2x4_comp.srs -osyn ..\synwork\decoder2x4_mult.srs -log ..\synlog\decoder2x4_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\decoder2x4_comp.srs|io:i|time:1701074585|size:1721|exec:0|csum:32406111536E3EF6E908A3031DD8B539
+file:..\synwork\decoder2x4_mult.srs|io:o|time:1701074586|size:1508|exec:0|csum:
+file:..\synlog\decoder2x4_multi_srs_gen.srr|io:o|time:1701074586|size:509|exec:0|csum:
+file:D:\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:D:\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

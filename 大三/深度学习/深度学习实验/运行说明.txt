@@ -1,0 +1,9 @@
+实验1
+数据集名为MNIST_Data,与该文件在同一目录下运行
+实验2
+替换.\深度学习\03 实验指导书\03循环神经网络 同名文件即可
+实验3
+替换深度学习\03 实验指导书\02卷积神经网络\4-基于MindSpore实现目标检测示例 同名文件即可
+实验4
+在命令行运行llama.ipynb上的指令即可，记得去llama_lab/mindformers/configs/llama/run_llama_7b_lora.yaml
+修改115行的显存为28GB即可

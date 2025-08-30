@@ -1,0 +1,5 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG364 :"C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\hdl\model41.v":21:7:21:13|Synthesizing module model41 in library work.
+@N|Running in 64-bit mode
+

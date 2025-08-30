@@ -1,0 +1,60 @@
+# Reading D:/libero/Modelsim/tcl/vsim/pref.tcl
+# do run.do
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap postlayout ../designer/impl1/simulation/postlayout 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vmap 10.5c Lib Mapping Utility 2016.07 Jul 21 2016
+# vmap proasic3 D:/libero/Designer/lib/modelsim/precompiled/vlog/proasic3 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 17:15:21 on Dec 27,2023
+# vlog -reportprogress 300 -vlog01compat -work postlayout D:/experiment/HC153/designer/impl1/HC153_ba.v 
+# -- Compiling module HC153
+# 
+# Top level modules:
+# 	HC153
+# End time: 17:15:21 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi vlog 10.5c Compiler 2016.07 Jul 21 2016
+# Start time: 17:15:22 on Dec 27,2023
+# vlog -reportprogress 300 "+incdir+D:/experiment/HC153/stimulus" -vlog01compat -work postlayout D:/experiment/HC153/stimulus/HC153test.v 
+# -- Compiling module HC153test
+# 
+# Top level modules:
+# 	HC153test
+# End time: 17:15:22 on Dec 27,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -L proasic3 -L postlayout -t 1ps -sdfmax /newone=D:/experiment/HC153/designer/impl1/HC153_ba.sdf postlayout.HC153test 
+# Start time: 17:15:22 on Dec 27,2023
+# //  ModelSim Microsemi 10.5c Jul 21 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading postlayout.HC153test
+# Loading postlayout.HC153
+# Loading proasic3.IOPAD_IN
+# Loading proasic3.IOPAD_TRI
+# Loading proasic3.MX2
+# Loading proasic3.IOIN_IB
+# Loading proasic3.NOR2A
+# Loading proasic3.IOTRI_OB_EB
+# Loading proasic3.GND
+# Loading proasic3.VCC
+# SDF 10.5c Compiler 2016.07 Jul 21 2016
+# 
+# Loading instances from D:/experiment/HC153/designer/impl1/HC153_ba.sdf
+# Loading proasic3.UDP_MUX2
+# Loading timing data from D:/experiment/HC153/designer/impl1/HC153_ba.sdf
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /HC153test File: D:/experiment/HC153/stimulus/HC153test.v
+# End time: 17:15:44 on Dec 27,2023, Elapsed time: 0:00:22
+# Errors: 0, Warnings: 0

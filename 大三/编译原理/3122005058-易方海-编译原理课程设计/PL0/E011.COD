@@ -1,0 +1,15 @@
+=== COMPILE PL0 ===
+  0 PROGRAM EX011; 
+  0 VAR A,B; 
+  1 BEGIN 
+  2   A:=9; 
+  4   B:=2; 
+  6   IF (A * 2) < (B + 6) THEN 
+ 13 	WRITE(A) 
+ 16  ELSE 
+ 17 	WRITE(B); 
+ 21 END. 
+~~~ RUN PL0 ~~~
+2
+~~~ END PL0 ~~~
+

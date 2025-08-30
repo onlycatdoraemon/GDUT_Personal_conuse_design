@@ -1,0 +1,9 @@
+PROGRAM EX02;
+VAR A;
+BEGIN
+  A:=55;
+  A *= 3;
+  WRITE(A);
+  A /= 3;
+  WRITE(A);
+END.

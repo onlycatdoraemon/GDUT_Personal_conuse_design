@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  HC86  -multisrs  D:\experiment\HC86\synthesis\synwork\HC86_comp.srs  -osyn  D:\experiment\HC86\synthesis\synwork\HC86_mult.srs  -log  D:\experiment\HC86\synthesis\synlog\HC86_multi_srs_gen.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top HC86 -multisrs ..\synwork\HC86_comp.srs -osyn ..\synwork\HC86_mult.srs -log ..\synlog\HC86_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\HC86_comp.srs|io:i|time:1703659315|size:1456|exec:0|csum:3C34B2CA36D2B8492974E1285708050E
+file:..\synwork\HC86_mult.srs|io:o|time:1703659316|size:1250|exec:0|csum:
+file:..\synlog\HC86_multi_srs_gen.srr|io:o|time:1703659316|size:409|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

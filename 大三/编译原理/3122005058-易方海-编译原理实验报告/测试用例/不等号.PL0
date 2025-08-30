@@ -1,0 +1,10 @@
+PROGRAM EX01;
+VAR A, B;
+BEGIN
+  A := 5;
+  B := 10;
+
+  IF A != B THEN WRITE(1);
+  IF A < B THEN WRITE(A); 
+  IF A <= 5 THEN WRITE(3); 
+END.

@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC153/simulation
+vHC153
+!s110 1703668521
+!i10b 1
+!s100 ATZ`J_aY`VR_oMi;<Ab>Z2
+IB>:[l9gLA@0TV3E2]aKKH3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703668515
+8D:/experiment/HC153/designer/impl1/HC153_ba.v
+FD:/experiment/HC153/designer/impl1/HC153_ba.v
+L0 6
+Z2 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703668521.000000
+!s107 D:/experiment/HC153/designer/impl1/HC153_ba.v|
+!s90 -reportprogress|300|-vlog01compat|-work|postlayout|D:/experiment/HC153/designer/impl1/HC153_ba.v|
+!s101 -O0
+!i113 1
+Z3 o-vlog01compat -work postlayout -O0
+Z4 tCvgOpt 0
+n@h@c153
+vHC153test
+!s110 1703668522
+!i10b 1
+!s100 zo5nV^Kn18TC8kMWgiS:R3
+I9FH<?kc8a6z`JcS?Y:V;U3
+R1
+R0
+w1703668330
+8D:/experiment/HC153/stimulus/HC153test.v
+FD:/experiment/HC153/stimulus/HC153test.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1703668522.000000
+!s107 D:/experiment/HC153/stimulus/HC153test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC153/stimulus|-vlog01compat|-work|postlayout|D:/experiment/HC153/stimulus/HC153test.v|
+!s101 -O0
+!i113 1
+R3
+!s92 +incdir+D:/experiment/HC153/stimulus -vlog01compat -work postlayout -O0
+R4
+n@h@c153test

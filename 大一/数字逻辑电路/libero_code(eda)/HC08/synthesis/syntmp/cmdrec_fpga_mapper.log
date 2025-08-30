@@ -1,0 +1,16 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -prodtype  synplify_pro   -encrypt  -pro  -rundir  D:\experiment\HC08\synthesis   -part A3P060  -package VQFP100  -grade -1    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile D:\experiment\HC08\synthesis\synlog\report\HC08_fpga_mapper.xml  -licensetype  synplifypro_actel  -flow mapping  -mp  4  -prjfile  D:\experiment\HC08\synthesis\scratchproject.prs  -implementation  synthesis  -multisrs  -oedif  D:\experiment\HC08\synthesis\HC08.edn   -freq 100.000   D:\experiment\HC08\synthesis\synwork\HC08_prem.srd  -sap  D:\experiment\HC08\synthesis\HC08.sap  -otap  D:\experiment\HC08\synthesis\HC08.tap  -omap  D:\experiment\HC08\synthesis\HC08.map  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -sap  D:\experiment\HC08\synthesis\HC08.sap  -ologparam  D:\experiment\HC08\synthesis\syntmp\HC08.plg  -osyn  D:\experiment\HC08\synthesis\HC08.srm  -prjdir  D:\experiment\HC08\synthesis\  -prjname  HC08_syn  -log  D:\experiment\HC08\synthesis\synlog\HC08_fpga_mapper.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade -1 -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\HC08_fpga_mapper.xml -licensetype synplifypro_actel -flow mapping -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -multisrs -oedif ..\HC08.edn -freq 100.000 ..\synwork\HC08_prem.srd -sap ..\HC08.sap -otap ..\HC08.tap -omap ..\HC08.map -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -sap ..\HC08.sap -ologparam HC08.plg -osyn ..\HC08.srm -prjdir ..\ -prjname HC08_syn -log ..\synlog\HC08_fpga_mapper.srr
+rc:0 success:1 runtime:1
+file:..\scratchproject.prs|io:o|time:1703657688|size:1631|exec:0|csum:
+file:..\HC08.edn|io:o|time:1703657691|size:7810|exec:0|csum:
+file:..\synwork\HC08_prem.srd|io:i|time:1703657690|size:1542|exec:0|csum:3BA3855460D4D49862FD522BE07D9E5D
+file:..\HC08.sap|io:o|time:1703657690|size:113|exec:0|csum:
+file:..\HC08.tap|io:o|time:0|size:0|exec:0|csum:
+file:..\HC08.map|io:o|time:1703657691|size:28|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\HC08.sap|io:o|time:1703657690|size:113|exec:0|csum:
+file:HC08.plg|io:o|time:1703657691|size:97|exec:0|csum:
+file:..\HC08.srm|io:o|time:1703657691|size:63996|exec:0|csum:
+file:..\synlog\HC08_fpga_mapper.srr|io:o|time:1703657691|size:7373|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

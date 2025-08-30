@@ -1,0 +1,55 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/do'ra'e'mo'n/Desktop/aaa/simulation
+vdecoder2x4
+!s110 1700925779
+!i10b 1
+!s100 lnNQM7Afj3<1PiVcFY@U_2
+IaQJH7Ca=m=B;G:5bMXF1>1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1700925728
+8C:/Users/do'ra'e'mo'n/Desktop/aaa/synthesis/decoder2x4.v
+FC:/Users/do'ra'e'mo'n/Desktop/aaa/synthesis/decoder2x4.v
+L0 5
+Z2 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1700925779.000000
+!s107 C:/Users/do'ra'e'mo'n/Desktop/aaa/synthesis/decoder2x4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|postsynth|C:/Users/do'ra'e'mo'n/Desktop/aaa/synthesis/decoder2x4.v|
+!s101 -O0
+!i113 1
+Z3 o-vlog01compat -work postsynth -O0
+Z4 tCvgOpt 0
+vtestdecoder2x4
+!s110 1700925780
+!i10b 1
+!s100 S56L4jFN_1YHCNE27dLJ22
+IC?>9XA=>E?K2kC?4V3H3U3
+R1
+R0
+w1700924678
+8C:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus/testbench.v
+FC:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus/testbench.v
+L0 29
+R2
+r1
+!s85 0
+31
+!s108 1700925780.000000
+!s107 C:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus/testbench.v|
+!s90 -reportprogress|300|+incdir+C:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus|-vlog01compat|-work|postsynth|C:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus/testbench.v|
+!s101 -O0
+!i113 1
+R3
+!s92 +incdir+C:/Users/do'ra'e'mo'n/Desktop/aaa/stimulus -vlog01compat -work postsynth -O0
+R4

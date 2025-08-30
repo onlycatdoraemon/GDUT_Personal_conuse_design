@@ -1,0 +1,24 @@
+*****************************************************************
+Pin Report - Date: Wed Dec 27 14:06:14 2023 Pinchecksum: NOT-AVAILABLE
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: HC04
+Family: ProASIC3
+Die: A3P060
+Package: 100 VQFP
+*****************************************************************
+Port |Pin |Fixed |Function      |I/O Std |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+-----|----|------|--------------|--------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+A1    6    No     GAC2/IO94RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+A2    80   No     GBC1/IO20RSB0  LVTTL    ---                ---   None           ---   ---               No           No
+A3    43   No     IO57RSB1       LVTTL    ---                ---   None           ---   ---               No           No
+A4    28   No     GEC2/IO69RSB1  LVTTL    ---                ---   None           ---   ---               No           No
+A5    85   No     IO13RSB0       LVTTL    ---                ---   None           ---   ---               No           No
+A6    35   No     IO62RSB1       LVTTL    ---                ---   None           ---   ---               No           No
+Y1    7    No     IO93RSB1       LVTTL    12                 High  None           No    35                No           No
+Y2    81   No     GBC0/IO19RSB0  LVTTL    12                 High  None           No    35                No           No
+Y3    44   No     GDC2/IO56RSB1  LVTTL    12                 High  None           No    35                No           No
+Y4    29   No     IO68RSB1       LVTTL    12                 High  None           No    35                No           No
+Y5    86   No     IO11RSB0       LVTTL    12                 High  None           No    35                No           No
+Y6    34   No     IO63RSB1       LVTTL    12                 High  None           No    35                No           No

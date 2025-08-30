@@ -1,0 +1,322 @@
+KEY LIBERO "11.9"
+KEY CAPTURE "11.9.6.7"
+KEY DEFAULT_IMPORT_LOC ""
+KEY DEFAULT_OPEN_LOC ""
+KEY ProjectID "0"
+KEY HDLTechnology "VERILOG"
+KEY VERILOGMODE "VERILOG2001"
+KEY VHDLMODE "VHDL2008"
+KEY UseConstraintFlowTechnology "FALSE"
+KEY VendorTechnology_Family "ProASIC3"
+KEY VendorTechnology_Die "IS2X2M1"
+KEY VendorTechnology_Package "vq100"
+KEY VendorTechnology_Speed "-1"
+KEY VendorTechnology_DieVoltage "1.5"
+KEY VendorTechnology_PART_RANGE "COM"
+KEY VendorTechnology_DSW_VCCA_VOLTAGE_RAMP_RATE ""
+KEY VendorTechnology_IO_DEFT_STD "LVTTL"
+KEY VendorTechnology_OPCONR ""
+KEY VendorTechnology_PLL_SUPPLY ""
+KEY VendorTechnology_RAD_EXPOSURE ""
+KEY VendorTechnology_RESERVEMIGRATIONPINS "1"
+KEY VendorTechnology_RESTRICTPROBEPINS "1"
+KEY VendorTechnology_RESTRICTSPIPINS "0"
+KEY VendorTechnology_SYSTEM_CONTROLLER_SUSPEND_MODE ""
+KEY VendorTechnology_TARGETDEVICESFORMIGRATION "IS2X2M1"
+KEY VendorTechnology_TEMPR "COM"
+KEY VendorTechnology_UNUSED_MSS_IO_RESISTOR_PULL "None"
+KEY VendorTechnology_VCCI_1.5_VOLTR "COM"
+KEY VendorTechnology_VCCI_1.8_VOLTR "COM"
+KEY VendorTechnology_VCCI_2.5_VOLTR "COM"
+KEY VendorTechnology_VCCI_3.3_VOLTR "COM"
+KEY VendorTechnology_VOLTR "COM"
+KEY ProjectLocation "D:\experiment\HC85"
+KEY ProjectDescription ""
+KEY Pa4PeripheralNewSeq "GOOD"
+KEY SimulationType "VERILOG"
+KEY Vendor "Actel"
+KEY ActiveRoot "HC85::work"
+LIST REVISIONS
+VALUE="Impl1",NUM=1
+CURREV=1
+ENDLIST
+LIST FileManager
+VALUE "<project>\designer\impl1\HC85.adb,adb"
+STATE="utd"
+TIME="1703669551"
+SIZE="48128"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85.ide_des,ide_des"
+STATE="utd"
+TIME="1703669551"
+SIZE="918"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85_ba.sdf,ba_sdf"
+STATE="utd"
+TIME="1703669551"
+SIZE="19934"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85_ba.v,ba_hdl"
+STATE="utd"
+TIME="1703669551"
+SIZE="8780"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85_ba_log.rpt,log"
+STATE="utd"
+TIME="1703669551"
+SIZE="730"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85_compile_log.rpt,log"
+STATE="utd"
+TIME="1703669498"
+SIZE="7247"
+ENDFILE
+VALUE "<project>\designer\impl1\HC85_placeroute_log.rpt,log"
+STATE="utd"
+TIME="1703669506"
+SIZE="2337"
+ENDFILE
+VALUE "<project>\hdl\HC85.v,hdl"
+STATE="utd"
+TIME="1703669225"
+SIZE="410"
+ENDFILE
+VALUE "<project>\simulation\HC85test_postlayout_simulation.log,log"
+STATE="utd"
+TIME="1703669584"
+SIZE="3243"
+ENDFILE
+VALUE "<project>\simulation\HC85test_postsynth_simulation.log,log"
+STATE="utd"
+TIME="1703669549"
+SIZE="2388"
+ENDFILE
+VALUE "<project>\simulation\HC85test_presynth_simulation.log,log"
+STATE="utd"
+TIME="1703669456"
+SIZE="2045"
+ENDFILE
+VALUE "<project>\simulation\run.do,do"
+STATE="utd"
+TIME="1703669551"
+SIZE="843"
+ENDFILE
+VALUE "<project>\stimulus\HC85test.v,tb_hdl"
+STATE="utd"
+TIME="1703669254"
+SIZE="486"
+ENDFILE
+VALUE "<project>\synthesis\HC85.edn,syn_edn"
+STATE="utd"
+TIME="1703669321"
+SIZE="25090"
+ENDFILE
+VALUE "<project>\synthesis\HC85.so,so"
+STATE="utd"
+TIME="1703669321"
+SIZE="196"
+ENDFILE
+VALUE "<project>\synthesis\HC85.v,syn_hdl"
+STATE="utd"
+TIME="1703669513"
+SIZE="6981"
+ENDFILE
+VALUE "<project>\synthesis\HC85_sdc.sdc,syn_sdc"
+STATE="utd"
+TIME="1703669321"
+SIZE="310"
+ENDFILE
+VALUE "<project>\synthesis\HC85_syn.prj,prj"
+STATE="utd"
+TIME="1703669332"
+SIZE="1390"
+ENDFILE
+ENDLIST
+LIST UsedFile
+ENDLIST
+LIST NewModulesInfo
+LIST "HC85::work"
+FILE "<project>\hdl\HC85.v,hdl"
+LIST AssociatedStimulus
+VALUE "<project>\stimulus\HC85test.v,tb_hdl"
+ENDLIST
+LIST ProjectState5.1
+LIST Impl1
+LiberoState=Post_Layout
+ideDESIGNER(<project>\designer\impl1\HC85.adb,adb)=StateSuccess
+ideSYNTHESIS(<project>\synthesis\HC85.edn,syn_edn)=StateSuccess
+ideSTIMULUS=StateSuccess
+LIST FlowOptions
+UsePhySynth=FALSE
+UseSynth=TRUE
+UseFhbAutoInst=FALSE
+ENDLIST
+Used_File_List
+ENDUsed_File_List
+ENDLIST
+ENDLIST
+LIST PinReports
+VALUE "<project>\designer\impl1\HC85_report_pin_byname.txt,log"
+VALUE "<project>\designer\impl1\HC85_report_pin_bynumber.txt,log"
+ENDLIST
+ENDLIST
+ENDLIST
+LIST AssociatedStimulus
+LIST HC85
+VALUE "<project>\stimulus\HC85test.v,tb_hdl"
+ENDLIST
+ENDLIST
+LIST Other_Association
+ENDLIST
+LIST SimulationOptions
+UseAutomaticDoFile=true
+IncludeWaveDo=false
+Type=max
+RunTime=1000ns
+Resolution=1ps
+VsimOpt=
+EntityName=HC85test
+TopInstanceName=newone
+DoFileName=
+DoFileName2=wave.do
+DoFileParams=
+DisplayDUTWave=false
+LogAllSignals=false
+DisablePulseFiltering=false
+DumpVCD=false
+VCDFileName=power.vcd
+VHDL2008=false
+Verilog2001=false
+SystemVerilog=false
+TimeUnit=1
+TimeUnitBase=ns
+Precision=100
+PrecisionBase=ps
+ENDLIST
+LIST ModelSimLibPath
+UseCustomPath=FALSE
+LibraryPath=
+ENDLIST
+LIST GlobalFlowOptions
+GenerateHDLAfterSynthesis=FALSE
+GenerateHDLAfterPhySynthesis=FALSE
+RunDRCAfterSynthesis=FALSE
+AutoCheckConstraints=TRUE
+UpdateModelSimIni=TRUE
+NoIOMode=FALSE
+PeriInitStandalone=FALSE
+EnableViewDraw=FALSE
+UpdateViewDrawIni=TRUE
+GenerateHDLFromSchematic=TRUE
+VmNetlistFlowOn=FALSE
+EnableDesignSeparationOn=FALSE
+EnableSETMitigationOn=FALSE
+DisplayFanoutLimit=10
+AbortFlowOnPDCErrorsOn=TRUE
+AbortFlowOnSDCErrorsOn=TRUE
+InstantiateInSmartDesign=TRUE
+FlashProInputFile=pdb
+SmartGenCompileReport=T
+ENDLIST
+LIST PhySynthesisOptions
+ENDLIST
+LIST Profiles
+NAME="SoftConsole"
+FUNCTION="SoftwareIDE"
+TOOL="SoftConsole"
+LOCATION="eclipse.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="Synplify Pro ME"
+FUNCTION="Synthesis"
+TOOL="Synplify Pro ME"
+LOCATION="D:\libero\SynplifyPro\bin\synplify_pro.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="ModelSim ME"
+FUNCTION="Simulation"
+TOOL="ModelSim"
+LOCATION="D:\libero\Modelsim\win32acoem\modelsim.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="FPExpress"
+FUNCTION="Program"
+TOOL="FlashPro"
+LOCATION="D:\libero\Designer\bin\FPExpress.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+NAME="Identify Debugger"
+FUNCTION="IdentifyDebugger"
+TOOL="Identify Debugger"
+LOCATION="D:\libero\Identify\bin\identify_debugger.exe"
+PARAM=""
+BATCH=0
+LICENSE=""
+IS32BIT="1"
+EndProfile
+ENDLIST
+LIST ProjectState5.1
+LIST "HC85::work"
+LIST Impl1
+LiberoState=Post_Layout
+ideDESIGNER(<project>\designer\impl1\HC85.adb,adb)=StateSuccess
+ideSYNTHESIS(<project>\synthesis\HC85.edn,syn_edn)=StateSuccess
+ideSTIMULUS=StateSuccess
+LIST FlowOptions
+UsePhySynth=FALSE
+UseSynth=TRUE
+UseFhbAutoInst=FALSE
+ENDLIST
+Used_File_List
+ENDUsed_File_List
+ENDLIST
+ENDLIST
+ENDLIST
+LIST ExcludePackageForSimulation
+ENDLIST
+LIST ExcludePackageForSynthesis
+ENDLIST
+LIST IncludeModuleForSimulation
+ENDLIST
+LIST CDBOrder
+ENDLIST
+LIST UserCustomizedFileList
+ENDLIST
+LIST OpenedFileList
+ORIENTATION;HORIZONTAL
+Reports;Reports;0
+ReportsCurrentItem;Export Back Annotated Files:HC85_ba_log.rpt
+StartPage;StartPage;0
+HDL;hdl\HC85.v;0
+HDL;stimulus\HC85test.v;0
+ACTIVEVIEW;Reports
+ENDLIST
+LIST ModuleSubBlockList
+LIST "HC85::work","hdl\HC85.v","FALSE","FALSE"
+ENDLIST
+LIST "HC85test::work","stimulus\HC85test.v","FALSE","TRUE"
+SUBBLOCK "HC85::work","hdl\HC85.v","FALSE","FALSE"
+ENDLIST
+ENDLIST
+LIST ActiveTestBenchList
+ENDLIST
+LIST IOTabList
+ENDLIST
+LIST FPTabList
+ENDLIST
+LIST TimingTabList
+ENDLIST
+LIST FDCTabList
+ENDLIST

@@ -1,0 +1,15 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -mp  4  -prjfile  D:\experiment\status\synthesis\scratchproject.prs  -implementation  synthesis  -prodtype  synplify_pro   -encrypt  -pro  -rundir  D:\experiment\status\synthesis   -part A3P060  -package VQFP100  -grade -1    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile D:\experiment\status\synthesis\synlog\report\mealymoore_premap.xml  -top_level_module  mealymoore  -oedif  D:\experiment\status\synthesis\mealymoore.edn  -conchk_prepass  D:\experiment\status\synthesis\mealymoore_cck.rpt   -freq 100.000   D:\experiment\status\synthesis\synwork\mealymoore_mult.srs  -flow prepass  -gcc_prepass  -osrd  D:\experiment\status\synthesis\synwork\mealymoore_prem.srd  -qsap  D:\experiment\status\synthesis\mealymoore.sap  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -ologparam  D:\experiment\status\synthesis\syntmp\mealymoore.plg  -osyn  D:\experiment\status\synthesis\synwork\mealymoore_prem.srd  -prjdir  D:\experiment\status\synthesis\  -prjname  mealymoore_syn  -log  D:\experiment\status\synthesis\synlog\mealymoore_premap.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade -1 -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\mealymoore_premap.xml -top_level_module mealymoore -oedif ..\mealymoore.edn -conchk_prepass ..\mealymoore_cck.rpt -freq 100.000 ..\synwork\mealymoore_mult.srs -flow prepass -gcc_prepass -osrd ..\synwork\mealymoore_prem.srd -qsap ..\mealymoore.sap -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -ologparam mealymoore.plg -osyn ..\synwork\mealymoore_prem.srd -prjdir ..\ -prjname mealymoore_syn -log ..\synlog\mealymoore_premap.srr
+rc:1 success:1 runtime:0
+file:..\scratchproject.prs|io:o|time:1703691796|size:1684|exec:0|csum:
+file:..\mealymoore.edn|io:o|time:1703774814|size:33959|exec:0|csum:
+file:..\mealymoore_cck.rpt|io:o|time:1703774827|size:20177|exec:0|csum:
+file:..\synwork\mealymoore_mult.srs|io:i|time:1703774826|size:2253|exec:0|csum:19A63E8E7C1F595B7D3905DEAFA0C26F
+file:..\synwork\mealymoore_prem.srd|io:o|time:1703774827|size:7071|exec:0|csum:
+file:..\mealymoore.sap|io:o|time:1703774827|size:513|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:mealymoore.plg|io:o|time:1703774827|size:0|exec:0|csum:
+file:..\synwork\mealymoore_prem.srd|io:o|time:1703774827|size:7071|exec:0|csum:
+file:..\synlog\mealymoore_premap.srr|io:o|time:1703774827|size:3458|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:..\..\..\..\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

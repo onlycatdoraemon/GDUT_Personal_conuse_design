@@ -1,0 +1,874 @@
+(DELAYFILE
+ (SDFVERSION "2.1")
+ (DESIGN "mealymoore")
+ (DATE "Thu Dec 28 22:50:27 2023")
+ (VENDOR "ACTEL")
+ (PROGRAM "Microsemi Libero Software, Release v11.9 SP6 Copyright (C) 1989-2020 Microsemi Corp. ")
+ (VERSION "11.9.6.7")
+ (DIVIDER /)
+ (VOLTAGE 1.58:1.50:1.43)
+ (PROCESS "best:nom:worst")
+ (TEMPERATURE 0:25:70)
+ (TIMESCALE 100ps)
+
+//Data source: Silicon verified
+
+ (CELL
+ (CELLTYPE "XA1B")
+ (INSTANCE tbmi1\/current_state_ns_i\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (9.94:12.37:13.50) (10.45:13.01:14.21))
+     (IOPATH A Y (3.82:5.36:6.05) (4.80:6.21:7.01))
+     (PORT B (2.55:3.18:3.47) (2.42:3.01:3.29))
+     (IOPATH B Y (3.10:4.48:5.06) (3.59:4.72:5.32))
+     (PORT C (2.33:2.90:3.17) (2.46:3.06:3.34))
+     (IOPATH C Y (3.15:3.97:4.48) (2.72:3.43:3.87))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AO1")
+ (INSTANCE tbmo2\/current_state_RNO_0\[4\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (13.02:16.21:17.70) (14.10:17.55:19.16))
+     (IOPATH A Y (2.87:3.62:4.08) (2.17:2.74:3.09))
+     (PORT B (3.02:3.76:4.11) (2.82:3.51:3.83))
+     (IOPATH B Y (3.39:4.27:4.82) (3.57:4.51:5.09))
+     (PORT C (6.23:7.76:8.47) (5.86:7.29:7.96))
+     (IOPATH C Y (3.92:4.94:5.57) (3.78:4.77:5.38))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3B")
+ (INSTANCE tbmo2\/current_state_ns_a2_0\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (20.57:25.60:27.95) (21.97:27.34:29.85))
+     (IOPATH A Y (4.49:5.66:6.39) (4.07:5.14:5.80))
+     (PORT B (2.62:3.26:3.56) (2.48:3.09:3.37))
+     (IOPATH B Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+     (PORT C (8.16:10.15:11.08) (8.77:10.91:11.91))
+     (IOPATH C Y (3.14:3.96:4.47) (2.77:3.50:3.95))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_IN")
+ (INSTANCE d_in_pad\[0\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT PAD (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH PAD Y (5.38:7.04:8.51) (3.81:4.93:5.86))
+  )
+  (PATHPULSE PAD Y (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge PAD) (20.00:20.00:20.00))
+     (WIDTH (negedge PAD) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmi1\/current_state\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.00:2.49:2.72) (2.09:2.60:2.84))
+     (PORT CLK (3.75:4.67:5.10) (3.82:4.75:5.19))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (12.35:15.37:16.78) (13.36:16.63:18.15))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.43:4.32:4.88))
+     (SETUP (negedge D) (posedge CLK) (3.22:4.06:4.58))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "OA1B")
+ (INSTANCE tbmo2\/current_state_ns_i\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (3.02:3.76:4.11) (2.82:3.51:3.83))
+     (IOPATH A Y (5.38:6.79:7.66) (3.90:4.91:5.54))
+     (PORT B (23.93:29.78:32.52) (25.71:32.01:34.94))
+     (IOPATH B Y (5.57:7.02:7.93) (3.80:4.79:5.41))
+     (PORT C (3.66:4.56:4.98) (3.44:4.28:4.67))
+     (IOPATH C Y (3.14:3.96:4.47) (2.91:3.67:4.14))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR2B")
+ (INSTANCE tbmo2\/current_state_RNO_1\[4\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (1.93:2.40:2.62) (1.99:2.48:2.71))
+     (IOPATH A Y (2.43:3.07:3.46) (2.31:2.91:3.28))
+     (PORT B (10.36:12.89:14.07) (11.07:13.78:15.04))
+     (IOPATH B Y (3.53:4.45:5.03) (3.77:4.76:5.37))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3B")
+ (INSTANCE tbmo2\/current_state_ns_a2\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (3.02:3.76:4.11) (2.82:3.51:3.83))
+     (IOPATH A Y (3.98:5.02:5.66) (3.83:4.83:5.46))
+     (PORT B (10.87:13.53:14.77) (11.63:14.48:15.81))
+     (IOPATH B Y (4.28:5.40:6.09) (3.83:4.83:5.46))
+     (PORT C (9.69:12.07:13.17) (10.16:12.64:13.80))
+     (IOPATH C Y (3.14:3.96:4.47) (2.77:3.50:3.95))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmo2\/current_state\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.09:2.60:2.84) (2.00:2.49:2.72))
+     (PORT CLK (3.72:4.63:5.05) (3.78:4.70:5.13))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (21.12:26.29:28.70) (23.13:28.78:31.43))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR2B")
+ (INSTANCE tbmi1\/current_state_RNICUCD\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.64:3.29:3.59) (2.51:3.12:3.41))
+     (IOPATH A Y (2.92:3.68:4.16) (3.07:3.88:4.38))
+     (PORT B (12.89:16.04:17.51) (13.71:17.07:18.63))
+     (IOPATH B Y (3.53:4.45:5.03) (3.77:4.76:5.37))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_mealy_pad\[2\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (7.25:9.02:9.85) (6.98:8.69:9.48))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmo2\/D_out_moore_1\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.79:3.47:3.79) (2.65:3.30:3.60))
+     (PORT CLK (3.87:4.82:5.26) (3.93:4.89:5.34))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (25.24:31.42:34.30) (27.76:34.56:37.73))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR2A")
+ (INSTANCE tbmo2\/current_state_ns_i_a2_1\[2\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (19.12:23.80:25.98) (20.48:25.49:27.83))
+     (IOPATH A Y (3.53:4.45:5.03) (3.77:4.76:5.37))
+     (PORT B (6.62:8.24:9.00) (6.18:7.70:8.40))
+     (IOPATH B Y (2.43:3.07:3.46) (2.31:2.91:3.28))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AO1A")
+ (INSTANCE tbmo2\/current_state_ns\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (6.28:7.82:8.54) (6.69:8.33:9.09))
+     (IOPATH A Y (3.11:3.92:4.42) (2.77:3.50:3.95))
+     (PORT B (2.09:2.60:2.84) (2.02:2.52:2.75))
+     (IOPATH B Y (3.39:4.27:4.82) (3.57:4.51:5.09))
+     (PORT C (2.09:2.61:2.84) (2.18:2.71:2.96))
+     (IOPATH C Y (4.59:5.79:6.54) (4.22:5.32:6.00))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOIN_IB")
+ (INSTANCE d_in_pad\[1\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT YIN (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH YIN Y (0.26:0.33:0.37) (0.24:0.30:0.34))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_mealy_pad\[1\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3B")
+ (INSTANCE tbmo2\/current_state_ns_a2_2_1\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (10.42:12.97:14.16) (11.22:13.96:15.24))
+     (IOPATH A Y (4.49:5.66:6.39) (4.07:5.14:5.80))
+     (PORT B (2.10:2.62:2.86) (2.18:2.71:2.96))
+     (IOPATH B Y (4.28:5.40:6.09) (3.83:4.83:5.46))
+     (PORT C (6.30:7.85:8.57) (5.93:7.39:8.06))
+     (IOPATH C Y (2.92:3.68:4.16) (2.15:2.71:3.06))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3A")
+ (INSTANCE tbmo2\/current_state_ns_a2\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.26:2.82:3.08) (2.20:2.73:2.98))
+     (IOPATH A Y (3.97:5.00:5.65) (3.83:4.83:5.46))
+     (PORT B (5.26:6.55:7.15) (5.02:6.25:6.82))
+     (IOPATH B Y (2.92:3.68:4.16) (2.15:2.71:3.06))
+     (PORT C (4.41:5.49:5.99) (4.72:5.88:6.41))
+     (IOPATH C Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AOI1")
+ (INSTANCE tbmi1\/D_out_mealy_1_RNO_0\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.79:3.47:3.78) (2.65:3.29:3.59))
+     (IOPATH A Y (5.44:6.86:7.75) (3.63:4.57:5.16))
+     (PORT B (12.87:16.02:17.50) (13.70:17.05:18.62))
+     (IOPATH B Y (5.88:7.41:8.37) (4.37:5.52:6.23))
+     (PORT C (19.17:23.86:26.05) (20.82:25.91:28.29))
+     (IOPATH C Y (2.38:3.00:3.39) (2.42:3.05:3.45))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AO1A")
+ (INSTANCE tbmo2\/current_state_ns_i_0\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.08:2.59:2.83) (2.15:2.68:2.92))
+     (IOPATH A Y (3.11:3.92:4.42) (2.77:3.50:3.95))
+     (PORT B (12.79:15.92:17.38) (13.60:16.93:18.48))
+     (IOPATH B Y (3.98:5.02:5.66) (3.80:4.79:5.41))
+     (PORT C (19.55:24.34:26.57) (21.36:26.59:29.03))
+     (IOPATH C Y (4.59:5.79:6.54) (4.22:5.32:6.00))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3")
+ (INSTANCE tbmo2\/current_state_ns_i\[2\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.15:2.68:2.92) (2.08:2.59:2.83))
+     (IOPATH A Y (2.92:3.68:4.16) (2.15:2.71:3.06))
+     (PORT B (2.29:2.85:3.11) (2.36:2.94:3.21))
+     (IOPATH B Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+     (PORT C (4.01:4.99:5.44) (4.24:5.27:5.76))
+     (IOPATH C Y (3.97:5.00:5.65) (3.83:4.83:5.46))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_mealy_pad\[0\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "CLKIO")
+ (INSTANCE clk_pad\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT A (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH A Y (2.08:2.62:2.96) (2.08:2.62:2.96))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOIN_IB")
+ (INSTANCE reset_pad\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT YIN (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH YIN Y (0.26:0.33:0.37) (0.24:0.30:0.34))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmi1\/D_out_mealy_1\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.09:2.60:2.84) (2.02:2.52:2.75))
+     (PORT CLK (3.74:4.66:5.09) (3.80:4.72:5.16))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (18.36:22.86:24.96) (19.88:24.75:27.02))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmi1\/current_state\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.09:2.60:2.84) (2.02:2.52:2.75))
+     (PORT CLK (3.74:4.66:5.09) (3.80:4.72:5.16))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (11.64:14.49:15.82) (12.25:15.25:16.65))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "OR3")
+ (INSTANCE tbmo2\/current_state_ns_1\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (3.89:4.85:5.29) (3.67:4.56:4.98))
+     (IOPATH A Y (2.15:2.71:3.06) (2.92:3.68:4.16))
+     (PORT B (2.18:2.71:2.96) (2.10:2.62:2.86))
+     (IOPATH B Y (3.83:4.83:5.46) (4.27:5.38:6.08))
+     (PORT C (2.09:2.60:2.84) (2.02:2.52:2.75))
+     (IOPATH C Y (4.08:5.15:5.81) (4.49:5.66:6.39))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_moore_pad\[0\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "MIN3X")
+ (INSTANCE tbmi1\/current_state_ns_i\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.66:3.31:3.61) (2.47:3.08:3.36))
+     (IOPATH A Y (2.06:3.68:4.16) (2.37:3.08:3.47))
+     (PORT B (16.21:20.18:22.03) (17.48:21.75:23.75))
+     (IOPATH B Y (3.10:4.48:5.06) (3.60:4.73:5.34))
+     (PORT C (2.65:3.30:3.60) (2.79:3.47:3.79))
+     (IOPATH C Y (3.83:5.37:6.06) (4.82:6.22:7.02))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_IN")
+ (INSTANCE reset_pad\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT PAD (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH PAD Y (5.38:7.04:8.51) (3.81:4.93:5.86))
+  )
+  (PATHPULSE PAD Y (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge PAD) (20.00:20.00:20.00))
+     (WIDTH (negedge PAD) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3A")
+ (INSTANCE tbmo2\/current_state_ns_a2_1\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.64:3.28:3.58) (2.52:3.14:3.42))
+     (IOPATH A Y (3.97:5.00:5.65) (3.83:4.83:5.46))
+     (PORT B (7.34:9.14:9.98) (7.75:9.65:10.53))
+     (IOPATH B Y (3.14:3.96:4.47) (2.77:3.50:3.95))
+     (PORT C (10.87:13.53:14.77) (11.63:14.48:15.81))
+     (IOPATH C Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR2B")
+ (INSTANCE tbmi1\/current_state_RNIE0DD\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (18.73:23.32:25.46) (20.32:25.29:27.61))
+     (IOPATH A Y (2.43:3.07:3.46) (2.31:2.91:3.28))
+     (PORT B (4.26:5.30:5.78) (4.01:4.99:5.45))
+     (IOPATH B Y (3.09:3.89:4.39) (3.75:4.73:5.34))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_IN")
+ (INSTANCE clk_pad\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT PAD (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH PAD Y (5.38:7.04:8.51) (3.81:4.93:5.86))
+  )
+  (PATHPULSE PAD Y (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge PAD) (20.00:20.00:20.00))
+     (WIDTH (negedge PAD) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1P1")
+ (INSTANCE tbmo2\/current_state\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.26:2.82:3.08) (2.20:2.73:2.98))
+     (PORT CLK (3.78:4.70:5.13) (3.86:4.80:5.24))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT PRE (23.92:29.77:32.51) (26.08:32.46:35.44))
+     (IOPATH PRE Q (3.19:4.02:4.54) ())
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge PRE) (2.13:2.52:2.52))
+     (RECOVERY (negedge PRE) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge PRE) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3")
+ (INSTANCE tbmi1\/D_out_mealy_1_RNO\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (6.22:7.75:8.46) (6.75:8.40:9.17))
+     (IOPATH A Y (3.14:3.96:4.47) (2.77:3.50:3.95))
+     (PORT B (2.61:3.24:3.54) (2.71:3.38:3.69))
+     (IOPATH B Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+     (PORT C (2.26:2.82:3.08) (2.20:2.73:2.98))
+     (IOPATH C Y (4.49:5.66:6.39) (4.08:5.15:5.81))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_moore_pad\[1\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_moore_pad\[2\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_IN")
+ (INSTANCE d_in_pad\[1\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT PAD (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH PAD Y (5.38:7.04:8.51) (3.81:4.93:5.86))
+  )
+  (PATHPULSE PAD Y (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge PAD) (20.00:20.00:20.00))
+     (WIDTH (negedge PAD) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR2A")
+ (INSTANCE tbmo2\/current_state_ns_i_a2\[2\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (9.11:11.34:12.38) (9.67:12.03:13.14))
+     (IOPATH A Y (3.53:4.45:5.03) (3.77:4.76:5.37))
+     (PORT B (6.40:7.97:8.70) (6.91:8.60:9.39))
+     (IOPATH B Y (2.92:3.68:4.16) (3.07:3.88:4.38))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AO1")
+ (INSTANCE tbmo2\/current_state_RNO\[4\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (1.99:2.48:2.71) (1.93:2.40:2.62))
+     (IOPATH A Y (3.11:3.92:4.42) (2.77:3.50:3.95))
+     (PORT B (22.54:28.05:30.63) (24.17:30.08:32.84))
+     (IOPATH B Y (3.98:5.02:5.66) (3.80:4.79:5.41))
+     (PORT C (2.02:2.52:2.75) (2.09:2.60:2.84))
+     (IOPATH C Y (4.58:5.78:6.52) (4.22:5.32:6.00))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmo2\/current_state\[3\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.19:2.72:2.97) (2.12:2.64:2.88))
+     (PORT CLK (3.72:4.63:5.05) (3.78:4.70:5.13))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (14.46:18.00:19.65) (15.66:19.49:21.28))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "IOIN_IB")
+ (INSTANCE d_in_pad\[0\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT YIN (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH YIN Y (0.26:0.33:0.37) (0.24:0.30:0.34))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_moore_pad\[0\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (8.20:10.21:11.14) (7.76:9.66:10.55))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOPAD_TRI")
+ (INSTANCE d_out_mealy_pad\[2\]\/U0\/U0)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH D PAD (13.88:18.16:21.97) (17.47:22.62:26.87))
+     (PORT E (0.00:0.00:0.00) (0.00:0.00:0.00))
+     (IOPATH E PAD (13.88:19.97:23.72) (17.29:23.06:27.39))
+  )
+  (PATHPULSE D PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+  (PATHPULSE E PAD (2.00:2.00:2.00) (2.00:2.00:2.00))
+ )
+ (TIMINGCHECK 
+     (WIDTH (posedge D) (20.00:20.00:20.00))
+     (WIDTH (negedge D) (20.00:20.00:20.00))
+     (WIDTH (posedge E) (20.00:20.00:20.00))
+     (WIDTH (negedge E) (20.00:20.00:20.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "NOR3")
+ (INSTANCE tbmo2\/current_state_ns_i_a2_0\[2\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (12.89:16.05:17.52) (13.71:17.06:18.63))
+     (IOPATH A Y (3.14:3.96:4.47) (2.77:3.50:3.95))
+     (PORT B (10.36:12.89:14.07) (11.07:13.78:15.04))
+     (IOPATH B Y (3.73:4.70:5.31) (3.63:4.57:5.16))
+     (PORT C (4.81:5.99:6.53) (4.45:5.53:6.04))
+     (IOPATH C Y (4.49:5.66:6.39) (4.08:5.15:5.81))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmo2\/current_state\[4\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.09:2.60:2.84) (2.00:2.49:2.72))
+     (PORT CLK (3.75:4.67:5.10) (3.80:4.73:5.17))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (19.51:24.28:26.51) (21.31:26.52:28.96))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_mealy_pad\[1\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (8.03:9.99:10.91) (7.64:9.51:10.39))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "MAJ3")
+ (INSTANCE tbmi1\/current_state_RNIQUPQ\[1\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (8.17:10.17:11.10) (7.88:9.81:10.71))
+     (IOPATH A Y (2.37:2.99:3.37) (2.44:3.08:3.47))
+     (PORT B (16.22:20.19:22.04) (17.49:21.77:23.76))
+     (IOPATH B Y (5.58:7.03:7.94) (3.80:4.79:5.41))
+     (PORT C (2.65:3.30:3.60) (2.79:3.47:3.79))
+     (IOPATH C Y (4.26:5.37:6.06) (3.85:4.86:5.49))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "OR2")
+ (INSTANCE tbmo2\/current_state_ns_o3\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (2.52:3.14:3.42) (2.38:2.96:3.24))
+     (IOPATH A Y (2.17:2.74:3.09) (3.03:3.83:4.32))
+     (PORT B (2.64:3.28:3.58) (2.52:3.14:3.42))
+     (IOPATH B Y (3.07:3.88:4.38) (3.86:4.87:5.50))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "AO1D")
+ (INSTANCE tbmo2\/current_state_ns_o2\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT A (19.63:24.43:26.67) (21.48:26.73:29.18))
+     (IOPATH A Y (3.11:3.92:4.42) (2.77:3.50:3.95))
+     (PORT B (12.79:15.92:17.38) (13.60:16.93:18.48))
+     (IOPATH B Y (3.39:4.27:4.82) (3.57:4.51:5.09))
+     (PORT C (2.79:3.47:3.79) (2.65:3.30:3.60))
+     (IOPATH C Y (3.92:4.94:5.57) (3.78:4.77:5.38))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_moore_pad\[1\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (7.59:9.45:10.31) (7.07:8.80:9.61))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_moore_pad\[2\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (7.94:9.88:10.78) (7.56:9.40:10.27))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "IOTRI_OB_EB")
+ (INSTANCE d_out_mealy_pad\[0\]\/U0\/U1)
+ (DELAY
+  (ABSOLUTE
+     (PORT D (7.54:9.39:10.25) (7.34:9.14:9.98))
+     (IOPATH D DOUT (3.90:4.91:5.54) (3.94:4.96:5.60))
+  )
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmo2\/current_state\[2\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.18:2.71:2.96) (2.09:2.60:2.83))
+     (PORT CLK (3.75:4.67:5.10) (3.80:4.73:5.17))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (14.46:18.00:19.65) (15.66:19.49:21.28))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+ (CELL
+ (CELLTYPE "DFN1C1")
+ (INSTANCE tbmi1\/D_out_mealy_1\[0\])
+ (DELAY
+  (ABSOLUTE
+     (PORT D (2.26:2.82:3.08) (2.20:2.73:2.98))
+     (PORT CLK (3.87:4.82:5.27) (3.94:4.90:5.35))
+     (IOPATH CLK Q (3.47:4.38:4.94) (4.40:5.55:6.27))
+     (PORT CLR (15.78:19.64:21.45) (17.17:21.38:23.34))
+     (IOPATH CLR Q () (3.19:4.02:4.54))
+  )
+ )
+ (TIMINGCHECK 
+     (SETUP (posedge D) (posedge CLK) (3.22:4.06:4.58))
+     (SETUP (negedge D) (posedge CLK) (3.43:4.32:4.88))
+     (HOLD (posedge D) (posedge CLK) (0.00:0.00:0.00))
+     (HOLD (negedge D) (posedge CLK) (0.00:0.00:0.00))
+     (WIDTH (posedge CLK) (3.44:4.06:4.06))
+     (WIDTH (negedge CLK) (3.11:3.67:3.67))
+     (WIDTH (posedge CLR) (2.13:2.52:2.52))
+     (RECOVERY (negedge CLR) (posedge CLK) (1.78:2.24:2.53))
+     (HOLD (negedge CLR) (posedge CLK) (0.00:0.00:0.00))
+ )
+ )
+)

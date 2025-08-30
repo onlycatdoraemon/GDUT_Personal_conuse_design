@@ -1,0 +1,9 @@
+D:\libero\SynplifyPro\bin64\c_hdl.exe  -osyn  D:\experiment\hc74pro\synthesis\synwork\HC74_comp.srs  -top  HC74  -hdllog  D:\experiment\hc74pro\synthesis\synlog\HC74_compiler.srr  -encrypt  -mp  4  -verification_mode 0  -verilog  -prodtype  synplify_pro  -nram -fixsmult -divnmod   -I D:\experiment\hc74pro\synthesis\  -I D:\libero\SynplifyPro\lib   -v2001  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -encrypt  -pro  -dmgen  D:\experiment\hc74pro\synthesis\dm  -ui -fid2 -ram -sharing on -ll 2000 -autosm  -lib work D:\experiment\hc74pro\hdl\HC74.v 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\c_hdl.exe -osyn ..\synwork\HC74_comp.srs -top HC74 -hdllog ..\synlog\HC74_compiler.srr -encrypt -mp 4 -verification_mode 0 -verilog -prodtype synplify_pro -nram -fixsmult -divnmod -I ..\ -I ..\..\..\..\libero\SynplifyPro\lib -v2001 -devicelib ..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v -encrypt -pro -dmgen ..\dm -ui -fid2 -ram -sharing on -ll 2000 -autosm -lib work ..\..\hdl\HC74.v
+rc:0 success:1 runtime:2
+file:..\synwork\HC74_comp.srs|io:o|time:1703687548|size:2042|exec:0|csum:
+file:..\synlog\HC74_compiler.srr|io:o|time:1703687548|size:2666|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\..\hdl\HC74.v|io:i|time:1703687423|size:1067|exec:0|csum:908140AA5136F70DBB30C263926A03FA
+file:..\..\..\..\libero\SynplifyPro\bin\c_hdl.exe|io:i|time:1508986516|size:1338368|exec:1|csum:4BE9471CC8F1F34D3F79DD6F3C07C7F5
+file:..\..\..\..\libero\SynplifyPro\bin64\c_hdl.exe|io:i|time:1508986724|size:1754112|exec:1|csum:0724D6BF71D325162DC071CC1383571C

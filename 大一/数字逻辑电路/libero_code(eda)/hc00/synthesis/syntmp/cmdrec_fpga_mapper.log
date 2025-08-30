@@ -1,0 +1,16 @@
+D:\libero\SynplifyPro\bin64\m_proasic.exe  -prodtype  synplify_pro   -encrypt  -pro  -rundir  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis   -part A3P060  -package VQFP100  -grade -1    -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synlog\report\HC00_fpga_mapper.xml  -top_level_module  HC00  -licensetype  synplifypro_actel  -flow mapping  -mp  4  -prjfile  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\scratchproject.prs  -implementation  synthesis  -multisrs  -oedif  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.edn   -freq 100.000   C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synwork\HC00_prem.srd  -sap  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.sap  -otap  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.tap  -omap  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.map  -devicelib  D:\libero\SynplifyPro\lib\proasic\proasic3.v  -sap  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.sap  -ologparam  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\syntmp\HC00.plg  -osyn  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\HC00.srm  -prjdir  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\  -prjname  HC00_syn  -log  C:\Users\do'ra'e'mo'n\Desktop\experiment\hc00\synthesis\synlog\HC00_fpga_mapper.srr 
+relcom:D:\libero\SynplifyPro\bin64\m_proasic.exe -prodtype synplify_pro -encrypt -pro -rundir ..\..\synthesis -part A3P060 -package VQFP100 -grade -1 -maxfan 24 -globalthreshold 50 -opcond COMWC -report_path 4000 -RWCheckOnRam 0 -summaryfile ..\synlog\report\HC00_fpga_mapper.xml -top_level_module HC00 -licensetype synplifypro_actel -flow mapping -mp 4 -prjfile ..\scratchproject.prs -implementation synthesis -multisrs -oedif ..\HC00.edn -freq 100.000 ..\synwork\HC00_prem.srd -sap ..\HC00.sap -otap ..\HC00.tap -omap ..\HC00.map -devicelib D:\libero\SynplifyPro\lib\proasic\proasic3.v -sap ..\HC00.sap -ologparam HC00.plg -osyn ..\HC00.srm -prjdir ..\ -prjname HC00_syn -log ..\synlog\HC00_fpga_mapper.srr
+rc:0 success:1 runtime:1
+file:..\scratchproject.prs|io:o|time:1703643687|size:1770|exec:0|csum:
+file:..\HC00.edn|io:o|time:1703644868|size:7904|exec:0|csum:
+file:..\synwork\HC00_prem.srd|io:i|time:1703644867|size:1766|exec:0|csum:3D8A50D939BA7208D70901C52C2D0CA3
+file:..\HC00.sap|io:o|time:1703644867|size:113|exec:0|csum:
+file:..\HC00.tap|io:o|time:0|size:0|exec:0|csum:
+file:..\HC00.map|io:o|time:1703644868|size:28|exec:0|csum:
+file:D:\libero\SynplifyPro\lib\proasic\proasic3.v|io:i|time:1508984288|size:49355|exec:0|csum:8134F444E2143EC94271A46B5CC33DA2
+file:..\HC00.sap|io:o|time:1703644867|size:113|exec:0|csum:
+file:HC00.plg|io:o|time:1703644868|size:97|exec:0|csum:
+file:..\HC00.srm|io:o|time:1703644868|size:64058|exec:0|csum:
+file:..\synlog\HC00_fpga_mapper.srr|io:o|time:1703644868|size:7400|exec:0|csum:
+file:D:\libero\SynplifyPro\bin\m_proasic.exe|io:i|time:1509330672|size:11119104|exec:1|csum:6BD6E9876645BB1B346C655471A0D71C
+file:D:\libero\SynplifyPro\bin64\m_proasic.exe|io:i|time:1509332086|size:14301696|exec:1|csum:CA7B630F1194A591FA1E520688EE75E2

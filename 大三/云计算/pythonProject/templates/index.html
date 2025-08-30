@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频水印合成</title>
+</head>
+<body>
+    <h1>上传视频和水印图片</h1>
+    <form id="uploadForm" enctype="multipart/form-data">
+        <label for="video">视频文件：</label>
+        <input type="file" id="video" name="video" accept="video/*" required>
+        <br><br>
+        <label for="image">水印图片：</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+        <br><br>
+        <button type="button" onclick="uploadFiles()">合成视频</button>
+    </form>
+
+    <h2>合成后的视频：</h2>
+    <video id="outputVideo" controls style="display:none; width:100%; max-width:600px;"></video>
+
+    <script>
+        function uploadFiles() {
+            const formData = new FormData(document.getElementById('uploadForm'));
+
+            fetch("/", {
+                method: "POST",
+                body: formData
+            })
+            .then(response => response.text())
+            .then(filename => {
+                const videoElement = document.getElementById("outputVideo");
+                videoElement.src = `/video/${filename}`;
+                videoElement.style.display = "block";
+                videoElement.play();
+            })
+            .catch(error => {
+                console.error("上传失败：", error);
+            });
+        }
+    </script>
+</body>
+</html>

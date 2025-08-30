@@ -1,0 +1,29 @@
+Target Part: A3P060_VQFP100_-1
+Report for cell HC74.verilog
+  Core Cell usage:
+              cell count     area count*area
+              AO1B     2      1.0        2.0
+               GND     1      0.0        0.0
+               INV     2      1.0        2.0
+               VCC     1      0.0        0.0
+
+
+              DFN1     2      1.0        2.0
+                   -----          ----------
+             TOTAL     8                 6.0
+
+
+  IO Cell usage:
+              cell count
+             INBUF     8
+            OUTBUF     4
+                   -----
+             TOTAL    12
+
+
+Core Cells         : 6 of 1536 (0%)
+IO Cells           : 12
+
+  RAM/ROM Usage Summary
+Block Rams : 0 of 4 (0%)
+

@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  mealymoore  -multisrs  D:\experiment\status\synthesis\synwork\mealymoore_comp.srs  -osyn  D:\experiment\status\synthesis\synwork\mealymoore_mult.srs  -log  D:\experiment\status\synthesis\synlog\mealymoore_multi_srs_gen.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top mealymoore -multisrs ..\synwork\mealymoore_comp.srs -osyn ..\synwork\mealymoore_mult.srs -log ..\synlog\mealymoore_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:..\synwork\mealymoore_comp.srs|io:i|time:1703774825|size:5345|exec:0|csum:9ED2AB93879BD5BF51678031795A407C
+file:..\synwork\mealymoore_mult.srs|io:o|time:1703774826|size:2253|exec:0|csum:
+file:..\synlog\mealymoore_multi_srs_gen.srr|io:o|time:1703774826|size:496|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

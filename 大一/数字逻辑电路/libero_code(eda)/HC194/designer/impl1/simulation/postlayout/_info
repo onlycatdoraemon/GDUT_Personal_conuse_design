@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC194/simulation
+vHC194
+Z1 !s110 1703689683
+!i10b 1
+!s100 S:oWjR:7QNLzzVE7fE5GW2
+InZ^bK[963IGz@ZaF[I_OL2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703689677
+8D:/experiment/HC194/designer/impl1/HC194_ba.v
+FD:/experiment/HC194/designer/impl1/HC194_ba.v
+L0 6
+Z3 OW;L;10.5c;63
+r1
+!s85 0
+31
+Z4 !s108 1703689683.000000
+!s107 D:/experiment/HC194/designer/impl1/HC194_ba.v|
+!s90 -reportprogress|300|-vlog01compat|-work|postlayout|D:/experiment/HC194/designer/impl1/HC194_ba.v|
+!s101 -O0
+!i113 1
+Z5 o-vlog01compat -work postlayout -O0
+Z6 tCvgOpt 0
+n@h@c194
+vHC194test
+R1
+!i10b 1
+!s100 PgYg=@?czAQgLKiC^T<3J1
+IMgc^49a4]J@3?Yi:Sdj;=1
+R2
+R0
+w1703689543
+8D:/experiment/HC194/stimulus/HC194test.v
+FD:/experiment/HC194/stimulus/HC194test.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/experiment/HC194/stimulus/HC194test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC194/stimulus|-vlog01compat|-work|postlayout|D:/experiment/HC194/stimulus/HC194test.v|
+!s101 -O0
+!i113 1
+R5
+!s92 +incdir+D:/experiment/HC194/stimulus -vlog01compat -work postlayout -O0
+R6
+n@h@c194test

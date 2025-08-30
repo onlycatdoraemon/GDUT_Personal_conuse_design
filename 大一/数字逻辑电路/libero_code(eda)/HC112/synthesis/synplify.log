@@ -1,0 +1,110 @@
+
+Starting:    D:\libero\SynplifyPro\bin64\mbin\synbatch.exe
+Install:     D:\libero\SynplifyPro
+Hostname:    ONLYCATDORAEMON
+Date:        Wed Dec 27 22:56:01 2023
+Version:     L-2016.09M-SP1-5
+
+Arguments:   -product synplify_pro -licensetype synplifypro_actel -batch -log synplify.log HC112_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel node-locked 
+Licensed Vendor: actel
+License Option: actel_oem
+
+Running in Vendor Mode
+
+
+Implementation not found: synthesis
+
+log file: "D:\experiment\HC112\synthesis\HC112.srr"
+
+Running: synthesis in foreground
+
+
+
+Running HC112_syn|synthesis
+
+
+Running: compile (Compile) on HC112_syn|synthesis
+# Wed Dec 27 22:56:01 2023
+
+
+Running: compile_flow (Compile Process) on HC112_syn|synthesis
+# Wed Dec 27 22:56:01 2023
+
+
+Running: compiler (Compile Input) on HC112_syn|synthesis
+# Wed Dec 27 22:56:01 2023
+
+Copied D:\experiment\HC112\synthesis\synwork\HC112_comp.srs to D:\experiment\HC112\synthesis\HC112.srs
+
+
+compiler completed
+# Wed Dec 27 22:56:02 2023
+
+Return Code: 0
+Run Time:00h:00m:01s
+
+
+Running: multi_srs_gen (Multi-srs Generator) on HC112_syn|synthesis
+# Wed Dec 27 22:56:02 2023
+
+
+multi_srs_gen completed
+# Wed Dec 27 22:56:02 2023
+
+Return Code: 0
+Run Time:00h:00m:00s
+
+Copied D:\experiment\HC112\synthesis\synwork\HC112_mult.srs to D:\experiment\HC112\synthesis\HC112.srs
+
+Complete: Compile Process on HC112_syn|synthesis
+
+
+Running: premap (Pre-mapping) on HC112_syn|synthesis
+# Wed Dec 27 22:56:02 2023
+
+
+premap completed with warnings
+# Wed Dec 27 22:56:03 2023
+
+Return Code: 1
+Run Time:00h:00m:01s
+
+Complete: Compile on HC112_syn|synthesis
+
+
+Running: map (Map) on HC112_syn|synthesis
+# Wed Dec 27 22:56:03 2023
+
+License granted for 4 parallel jobs
+
+
+Running: fpga_mapper (Map & Optimize) on HC112_syn|synthesis
+# Wed Dec 27 22:56:03 2023
+
+Copied D:\experiment\HC112\synthesis\synwork\HC112_m.srm to D:\experiment\HC112\synthesis\HC112.srm
+
+
+fpga_mapper completed with warnings
+# Wed Dec 27 22:56:03 2023
+
+Return Code: 1
+Run Time:00h:00m:00s
+
+Complete: Map on HC112_syn|synthesis
+
+Complete: Logic Synthesis on HC112_syn|synthesis
+
+Copied D:\experiment\HC112\synthesis\HC112.srr to D:\experiment\HC112\synthesis\backup\HC112.srr
+
+TCL script complete: "HC112_syn.tcl"
+
+exit status=0
+
+exit status=0
+
+License checkin: synplifypro_actel
+

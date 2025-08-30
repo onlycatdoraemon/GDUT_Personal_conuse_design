@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>图片搜索</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">图片搜索</h1>
+        {% with messages = get_flashed_messages() %}
+          {% if messages %}
+            <div class="alert alert-warning" role="alert">
+              {% for message in messages %}
+                {{ message }}
+              {% endfor %}
+            </div>
+          {% endif %}
+        {% endwith %}
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="{{ url_for('static', filename='masonry.pkgd.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='infinite-scroll.pkgd.min.js') }}"></script>
+    <script>
+        $(document).ready(function(){
+            var $grid = $('.grid').masonry({
+                itemSelector: '.grid-item',
+                columnWidth: '.grid-sizer',
+                percentPosition: true
+            });
+
+            $grid.imagesLoaded().progress(function() {
+                $grid.masonry('layout');
+            });
+
+            if ("{{ query|default('') }}" !== "") {
+                // 初始化Infinite Scroll
+                var infScroll = new InfiniteScroll('.grid', {
+                    path: function() {
+                        var nextPage = this.loadCount + 2; // 当前页 +1
+                        return '/search?query=' + encodeURIComponent("{{ query }}") + '&page=' + nextPage;
+                    },
+                    responseType: 'json',
+                    checkLastPage: true,
+                    history: false,
+                    scrollThreshold: 400,
+                    status: '.page-load-status',
+                    loadOnScroll: true
+                });
+
+                infScroll.on( 'success', function( data ) {
+                    if (data && data.hits && data.hits.length > 0) {
+                        var items = data.hits.map(function(hit) {
+                            return `
+                            <div class="grid-item">
+                                <a href="${hit.largeImageURL}" target="_blank">
+                                    <img src="${hit.previewURL}" alt="${hit.tags}" class="img-fluid">
+                                </a>
+                            </div>
+                            `;
+                        }).join('');
+
+                        // 创建DOM元素
+                        var $items = $(items);
+                        // 追加到Masonry布局中
+                        $grid.append($items).masonry('appended', $items);
+                    } else {
+                        infScroll.off('load'); // 没有更多图片时，停止加载
+                    }
+                });
+
+                infScroll.on('error', function(error, path) {
+                    console.error('加载更多图片时出错:', error);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

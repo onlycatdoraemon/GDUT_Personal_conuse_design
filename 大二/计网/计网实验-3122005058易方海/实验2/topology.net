@@ -1,0 +1,177 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = working
+    udp = 10001
+    [[3640]]
+        image = D:\GNS3\mirroe_file\CISCO3640.BIN
+        idlepc = 0x60558df8
+        sparsemem = True
+        ghostios = True
+        chassis = 3640
+    [[ROUTER PC2]]
+        model = 3640
+        console = 2109
+        aux = 2509
+        cnfg = configs\PC2.cfg
+        slot0 = NM-1FE-TX
+        f0/0 = SW1 f0/3
+        symbol = computer
+        x = -242.991378029
+        y = -6.34314575051
+        z = 1.0
+        hx = 13.5
+        hy = 55.0
+    [[ROUTER PC1]]
+        model = 3640
+        console = 2108
+        aux = 2508
+        cnfg = configs\PC1.cfg
+        slot0 = NM-1FE-TX
+        f0/0 = SW1 f0/2
+        symbol = computer
+        x = -601.170093579
+        y = -7.63603896932
+        z = 1.0
+        hx = 13.5
+        hy = 52.0
+    [[ROUTER SW1]]
+        model = 3640
+        console = 2105
+        aux = 2505
+        cnfg = configs\SW1.cfg
+        slot0 = NM-16ESW
+        f0/0 = R1 f0/0
+        f0/1 = SW2 f0/1
+        f0/2 = PC1 f0/0
+        f0/3 = PC2 f0/0
+        symbol = ethernet_switch
+        x = -273.0
+        y = -196.0
+        z = 1.0
+    [[ROUTER SW2]]
+        model = 3640
+        console = 2107
+        aux = 2507
+        cnfg = configs\SW2.cfg
+        slot0 = NM-16ESW
+        f0/0 = R1 f1/0
+        f0/1 = SW1 f0/1
+        f0/2 = PC3 f0/0
+        f0/3 = PC4 f0/0
+        symbol = ethernet_switch
+        x = 120.0
+        y = -202.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = working
+    udp = 10101
+    [[3640]]
+        image = D:\GNS3\mirroe_file\CISCO3640.BIN
+        idlepc = 0x60558df8
+        sparsemem = True
+        ghostios = True
+        chassis = 3640
+    [[ROUTER R1]]
+        model = 3640
+        console = 2112
+        aux = 2512
+        cnfg = configs\R1.cfg
+        slot0 = NM-1FE-TX
+        f0/0 = SW1 f0/0
+        slot1 = NM-1FE-TX
+        f1/0 = SW2 f0/0
+        x = -77.0
+        y = -377.0
+        z = 1.0
+    [[ROUTER PC3]]
+        model = 3640
+        console = 2110
+        aux = 2510
+        cnfg = configs\PC3.cfg
+        slot0 = NM-1FE-TX
+        f0/0 = SW2 f0/2
+        symbol = computer
+        x = 136.894444303
+        y = -14.0
+        z = 1.0
+        hx = 12.5
+        hy = 58.0
+    [[ROUTER PC4]]
+        model = 3640
+        console = 2111
+        aux = 2511
+        cnfg = configs\PC4.cfg
+        slot0 = NM-1FE-TX
+        f0/0 = SW2 f0/3
+        symbol = computer
+        x = 512.516810667
+        y = -12.5857864376
+        z = 1.0
+        hx = 14.5
+        hy = 55.0
+[GNS3-DATA]
+    configs = configs
+    workdir = working
+    m11 = 1.0
+    m22 = 1.0
+    [[NOTE 1]]
+        text = "3122005058 易方海"
+        x = -645.588491223
+        y = -272.644227665
+    [[NOTE 2]]
+        text = "ip:192.168.20.2/24\ngw:192.168.20.254/24"
+        x = -349.124891681
+        y = 82.1066017178
+    [[NOTE 3]]
+        text = "ip:192.168.20.4/24\ngw:192.168.20.254/24"
+        x = 393.333044483
+        y = 80.2781745931
+    [[NOTE 4]]
+        text = "ip:192.168.10.254"
+        x = -359.811183182
+        y = -346.207106781
+    [[NOTE 5]]
+        text = "VLAN 10"
+        x = -364.0
+        y = -140.5
+    [[NOTE 6]]
+        text = "VLAN 20"
+        x = -217.0
+        y = -137.5
+    [[NOTE 7]]
+        text = "ip:192.168.20.254"
+        x = 49.0
+        y = -347.5
+    [[NOTE 8]]
+        text = "VLAN 10"
+        x = -260.384776311
+        y = -288.056349186
+    [[NOTE 9]]
+        text = "VLAN 20"
+        x = 89.7279220614
+        y = -283.985281374
+    [[NOTE 10]]
+        text = "VLAN 10"
+        x = 45.0
+        y = -144.5
+    [[NOTE 11]]
+        text = "VLAN 20"
+        x = 206.0
+        y = -145.5
+    [[NOTE 12]]
+        text = "Trunk"
+        x = -74.0
+        y = -222.5
+    [[NOTE 13]]
+        text = "ip:192.168.10.1/24\ngw:192.168.10.254/24"
+        x = -714.61731573
+        y = 77.8639610307
+    [[NOTE 14]]
+        text = "ip:192.168.10.3/24\ngw:192.168.10.254/24"
+        x = 31.811183182
+        y = 81.6923881554
+    [[PIXMAP 1]]
+        path = D:\计算机网络\计算机网络实验课资料\实验资料111\实验资料\SWITCH\working\4ddd8d6eddc451dae9aec825bcfd5266d11632a8.png
+        x = 624.5
+        y = 184.5

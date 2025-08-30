@@ -1,0 +1,57 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/experiment/HC85/simulation
+vHC85
+!s110 1703669418
+!i10b 1
+!s100 5TlO8CWbYO8B0UVizJB3W0
+IU;;@:EVgV@=WoMJH;h8AF0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1703669225
+8D:/experiment/HC85/hdl/HC85.v
+FD:/experiment/HC85/hdl/HC85.v
+L0 1
+Z2 OW;L;10.5c;63
+r1
+!s85 0
+31
+!s108 1703669418.000000
+!s107 D:/experiment/HC85/hdl/HC85.v|
+!s90 -reportprogress|300|-vlog01compat|-work|presynth|D:/experiment/HC85/hdl/HC85.v|
+!s101 -O0
+!i113 1
+Z3 o-vlog01compat -work presynth -O0
+Z4 tCvgOpt 0
+n@h@c85
+vHC85test
+!s110 1703669419
+!i10b 1
+!s100 L`O:S>mk>OF]@oHJ15g;?0
+I>_VbMZEWa?mSVWjM6>I1i0
+R1
+R0
+w1703669254
+8D:/experiment/HC85/stimulus/HC85test.v
+FD:/experiment/HC85/stimulus/HC85test.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1703669419.000000
+!s107 D:/experiment/HC85/stimulus/HC85test.v|
+!s90 -reportprogress|300|+incdir+D:/experiment/HC85/stimulus|-vlog01compat|-work|presynth|D:/experiment/HC85/stimulus/HC85test.v|
+!s101 -O0
+!i113 1
+R3
+!s92 +incdir+D:/experiment/HC85/stimulus -vlog01compat -work presynth -O0
+R4
+n@h@c85test

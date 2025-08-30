@@ -1,0 +1,2 @@
+@W: CG133 :"C:\Users\do'ra'e'mo'n\Desktop\hc74pro\hdl\HC74.v":3:15:3:15|Object Q is declared but not assigned. Either assign a value or remove the declaration.
+

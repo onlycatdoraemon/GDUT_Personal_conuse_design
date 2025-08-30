@@ -1,0 +1,110 @@
+
+Starting:    D:\libero\SynplifyPro\bin64\mbin\synbatch.exe
+Install:     D:\libero\SynplifyPro
+Hostname:    ONLYCATDORAEMON
+Date:        Sun Nov 26 23:05:44 2023
+Version:     L-2016.09M-SP1-5
+
+Arguments:   -product synplify_pro -licensetype synplifypro_actel -batch -log synplify.log model41_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel node-locked 
+Licensed Vendor: actel
+License Option: actel_oem
+
+Running in Vendor Mode
+
+
+Implementation not found: synthesis
+
+log file: "C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\model41.srr"
+
+Running: synthesis in foreground
+
+
+
+Running model41_syn|synthesis
+
+
+Running: compile (Compile) on model41_syn|synthesis
+# Sun Nov 26 23:05:44 2023
+
+
+Running: compile_flow (Compile Process) on model41_syn|synthesis
+# Sun Nov 26 23:05:44 2023
+
+
+Running: compiler (Compile Input) on model41_syn|synthesis
+# Sun Nov 26 23:05:44 2023
+
+Copied C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synwork\model41_comp.srs to C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\model41.srs
+
+
+compiler completed
+# Sun Nov 26 23:05:50 2023
+
+Return Code: 0
+Run Time:00h:00m:06s
+
+
+Running: multi_srs_gen (Multi-srs Generator) on model41_syn|synthesis
+# Sun Nov 26 23:05:50 2023
+
+
+multi_srs_gen completed
+# Sun Nov 26 23:05:51 2023
+
+Return Code: 0
+Run Time:00h:00m:01s
+
+Copied C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synwork\model41_mult.srs to C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\model41.srs
+
+Complete: Compile Process on model41_syn|synthesis
+
+
+Running: premap (Pre-mapping) on model41_syn|synthesis
+# Sun Nov 26 23:05:51 2023
+
+
+premap completed
+# Sun Nov 26 23:05:53 2023
+
+Return Code: 0
+Run Time:00h:00m:02s
+
+Complete: Compile on model41_syn|synthesis
+
+
+Running: map (Map) on model41_syn|synthesis
+# Sun Nov 26 23:05:53 2023
+
+License granted for 4 parallel jobs
+
+
+Running: fpga_mapper (Map & Optimize) on model41_syn|synthesis
+# Sun Nov 26 23:05:53 2023
+
+Copied C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synwork\model41_m.srm to C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\model41.srm
+
+
+fpga_mapper completed
+# Sun Nov 26 23:05:54 2023
+
+Return Code: 0
+Run Time:00h:00m:01s
+
+Complete: Map on model41_syn|synthesis
+
+Complete: Logic Synthesis on model41_syn|synthesis
+
+Copied C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\model41.srr to C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\backup\model41.srr
+
+TCL script complete: "model41_syn.tcl"
+
+exit status=0
+
+exit status=0
+
+License checkin: synplifypro_actel
+

@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  model41  -multisrs  C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synwork\model41_comp.srs  -osyn  C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synwork\model41_mult.srs  -log  C:\Users\do'ra'e'mo'n\Desktop\code\code\4.1\a\synthesis\synlog\model41_multi_srs_gen.srr 
+relcom:D:\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top model41 -multisrs ..\synwork\model41_comp.srs -osyn ..\synwork\model41_mult.srs -log ..\synlog\model41_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:..\synwork\model41_comp.srs|io:i|time:1701011149|size:1507|exec:0|csum:6B81F9D62FB0823A03AAFB4F7384D6E1
+file:..\synwork\model41_mult.srs|io:o|time:1701011151|size:1282|exec:0|csum:
+file:..\synlog\model41_multi_srs_gen.srr|io:o|time:1701011151|size:409|exec:0|csum:
+file:D:\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:D:\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0

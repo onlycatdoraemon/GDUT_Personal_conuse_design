@@ -1,0 +1,24 @@
+=== COMPILE PL0 ===
+  0 PROGRAM D02; 
+  0 VAR A,B,C; 
+  1 BEGIN 
+  2   A:=9; 
+  4   C:=1; 
+  6   --A; 
+ 10   B:=10; 
+ 12   ++B; 
+ 16   WRITE(A); 
+ 19   WRITE(B); 
+ 22   C*=A; 
+ 26   WRITE(C++); 
+ 35   WRITE(C--); 
+ 44   WRITE(C); 
+ 47 END. 
+~~~ RUN PL0 ~~~
+8
+11
+8
+9
+8
+~~~ END PL0 ~~~
+

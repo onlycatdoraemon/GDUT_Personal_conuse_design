@@ -1,0 +1,8 @@
+D:\libero\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  HC74  -multisrs  D:\experiment\hc74pro\synthesis\synwork\HC74_comp.srs  -osyn  D:\experiment\hc74pro\synthesis\synwork\HC74_mult.srs  -log  D:\experiment\hc74pro\synthesis\synlog\HC74_multi_srs_gen.srr 
+relcom:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe -link -top HC74 -multisrs ..\synwork\HC74_comp.srs -osyn ..\synwork\HC74_mult.srs -log ..\synlog\HC74_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\HC74_comp.srs|io:i|time:1703687548|size:2042|exec:0|csum:D3E3F2788E67F2421ADE198D3B36777F
+file:..\synwork\HC74_mult.srs|io:o|time:1703687549|size:1838|exec:0|csum:
+file:..\synlog\HC74_multi_srs_gen.srr|io:o|time:1703687549|size:491|exec:0|csum:
+file:..\..\..\..\libero\SynplifyPro\bin\syn_nfilter.exe|io:i|time:1508986612|size:3128832|exec:1|csum:962D613D77B03012E41E67FDFAA0D819
+file:..\..\..\..\libero\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1508986884|size:3947520|exec:1|csum:17B0DA4185D3A16356E0044EDC31C9F0
